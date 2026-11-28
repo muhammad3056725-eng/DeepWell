@@ -1,15 +1,28 @@
 {
-  "stoppedAt": 25,
-  "skipped": [],
-  "failed": [
-    "island: prompt time cap reached",
-    "lake: prompt time cap reached",
-    "museum: prompt time cap reached",
-    "airport: prompt time cap reached"
+  "stoppedAt": 95,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
   ],
-  "built": 0,
-  "unchanged": 21,
+  "failed": [
+    "castle: prompt time cap reached",
+    "mosque: prompt time cap reached",
+    "university: prompt time cap reached",
+    "reptile: Wikidata retry limit reached",
+    "insect: This operation was aborted",
+    "dinosaur: Wikidata retry limit reached"
+  ],
+  "built": 1,
+  "unchanged": 60,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {}
+  "rejected": {
+    "bird": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    }
+  }
 }
