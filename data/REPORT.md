@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-11-28 · Manifest version: 54
-Packs: 350 · Answers: 355,220 · Pack bytes: 24,350,016 (23.22 MiB) / 60 MiB
+Built: 2026-11-28 · Manifest version: 56
+Packs: 352 · Answers: 355,883 · Pack bytes: 24,391,283 (23.26 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -10,7 +10,7 @@ Packs: 350 · Answers: 355,220 · Pack bytes: 24,350,016 (23.22 MiB) / 60 MiB
 | Art | 10 | 17608 | 983.5 |
 | Body | 5 | 1768 | 313 |
 | Brands | 7 | 11787 | 978 |
-| Film & TV | 12 | 28088 | 989 |
+| Film & TV | 13 | 28615 | 980 |
 | Food | 14 | 6663 | 162 |
 | Games | 6 | 7862 | 815 |
 | Geography | 47 | 79740 | 1001 |
@@ -20,7 +20,7 @@ Packs: 350 · Answers: 355,220 · Pack bytes: 24,350,016 (23.22 MiB) / 60 MiB
 | Music | 14 | 38718 | 1929.5 |
 | Mythology | 5 | 2922 | 589 |
 | Nature | 10 | 18953 | 663.5 |
-| People | 16 | 22864 | 1026 |
+| People | 17 | 23000 | 1017 |
 | Science | 10 | 7789 | 189 |
 | Space | 14 | 8776 | 306.5 |
 | Sports | 11 | 27145 | 1634 |
@@ -71,12 +71,9 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| composer | 5 | 0 |
-| film | 139 | 0 |
-| film-director | 3 | 0 |
-| politician | 415 | 0 |
-| footballer | 10 | 0 |
+| journalist | 136 | 0 |
+| screenwriter | 527 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 24,350,016 bytes (23.22 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 24,391,283 bytes (23.26 MiB); budget 60 MiB.
