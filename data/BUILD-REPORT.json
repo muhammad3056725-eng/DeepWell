@@ -1,24 +1,52 @@
 {
-  "stoppedAt": 95,
+  "stoppedAt": 248,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)"
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)",
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)",
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)",
+    "temple (pool too small; previous retained)",
+    "church (pool too small; previous retained)",
+    "forest (pool too small; previous retained)"
   ],
-  "failed": [
-    "castle: prompt time cap reached",
-    "mosque: prompt time cap reached",
-    "university: prompt time cap reached",
-    "reptile: Wikidata retry limit reached",
-    "insect: This operation was aborted",
-    "dinosaur: Wikidata retry limit reached"
+  "failed": [],
+  "built": 5,
+  "unchanged": 136,
+  "fallback": [
+    "politician"
   ],
-  "built": 1,
-  "unchanged": 60,
-  "fallback": [],
   "previousRetained": [],
   "rejected": {
-    "bird": {
+    "composer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "film": {
+      "invalid": 1,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "film-director": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "politician": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "footballer": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
