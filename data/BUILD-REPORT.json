@@ -1,12 +1,27 @@
 {
-  "stoppedAt": 30,
-  "skipped": [],
-  "failed": [
-    "museum: prompt time cap reached"
+  "stoppedAt": 111,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)",
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)"
   ],
-  "built": 0,
-  "unchanged": 29,
+  "failed": [
+    "reptile: Wikidata retry limit reached",
+    "insect: Wikidata retry limit reached",
+    "dinosaur: This operation was aborted"
+  ],
+  "built": 1,
+  "unchanged": 72,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {}
+  "rejected": {
+    "film": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    }
+  }
 }

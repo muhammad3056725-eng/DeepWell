@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-11-28 · Manifest version: 56
-Packs: 352 · Answers: 355,883 · Pack bytes: 24,391,283 (23.26 MiB) / 60 MiB
+Built: 2026-11-29 · Manifest version: 58
+Packs: 352 · Answers: 355,886 · Pack bytes: 24,391,814 (23.26 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -10,7 +10,7 @@ Packs: 352 · Answers: 355,883 · Pack bytes: 24,391,283 (23.26 MiB) / 60 MiB
 | Art | 10 | 17608 | 983.5 |
 | Body | 5 | 1768 | 313 |
 | Brands | 7 | 11787 | 978 |
-| Film & TV | 13 | 28615 | 980 |
+| Film & TV | 13 | 28618 | 980 |
 | Food | 14 | 6663 | 162 |
 | Games | 6 | 7862 | 815 |
 | Geography | 47 | 79740 | 1001 |
@@ -71,7 +71,8 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
+| film | 3 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 24,391,283 bytes (23.26 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 24,391,814 bytes (23.26 MiB); budget 60 MiB.
