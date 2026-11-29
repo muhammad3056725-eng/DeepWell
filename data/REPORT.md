@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-11-29 · Manifest version: 58
-Packs: 352 · Answers: 355,886 · Pack bytes: 24,391,814 (23.26 MiB) / 60 MiB
+Built: 2026-11-29 · Manifest version: 60
+Packs: 352 · Answers: 359,004 · Pack bytes: 24,659,907 (23.52 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -14,7 +14,7 @@ Packs: 352 · Answers: 355,886 · Pack bytes: 24,391,814 (23.26 MiB) / 60 MiB
 | Food | 14 | 6663 | 162 |
 | Games | 6 | 7862 | 815 |
 | Geography | 47 | 79740 | 1001 |
-| History | 18 | 23479 | 957.5 |
+| History | 18 | 26597 | 957.5 |
 | Language | 10 | 5652 | 251.5 |
 | Literature | 12 | 26256 | 971 |
 | Music | 14 | 38718 | 1929.5 |
@@ -71,8 +71,8 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| film | 3 | 0 |
+| politician | 3118 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 24,391,814 bytes (23.26 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 24,659,907 bytes (23.52 MiB); budget 60 MiB.

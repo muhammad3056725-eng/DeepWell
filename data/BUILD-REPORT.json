@@ -1,23 +1,26 @@
 {
-  "stoppedAt": 111,
+  "stoppedAt": 248,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)",
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)"
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)",
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)",
+    "temple (pool too small; previous retained)",
+    "church (pool too small; previous retained)",
+    "forest (pool too small; previous retained)"
   ],
   "failed": [
-    "reptile: Wikidata retry limit reached",
-    "insect: Wikidata retry limit reached",
-    "dinosaur: This operation was aborted"
+    "painting: prompt time cap reached"
   ],
   "built": 1,
-  "unchanged": 72,
+  "unchanged": 125,
   "fallback": [],
   "previousRetained": [],
   "rejected": {
-    "film": {
+    "politician": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
