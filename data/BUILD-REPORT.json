@@ -1,30 +1,39 @@
 {
-  "stoppedAt": 248,
+  "stoppedAt": null,
   "skipped": [
-    "superhero (pool too small; previous retained)",
-    "novel (pool too small; previous retained)",
-    "poem (pool too small; previous retained)",
-    "saint (pool too small; previous retained)",
-    "infectious-disease (pool too small; previous retained)",
-    "video-game-console (pool too small; previous retained)",
-    "pokemon (pool too small; previous retained)",
-    "temple (pool too small; previous retained)",
-    "church (pool too small; previous retained)",
-    "forest (pool too small; previous retained)"
+    "canal (pool too small; previous retained)",
+    "scientist (pool too small; previous retained)",
+    "musician (pool too small; previous retained)",
+    "singer-songwriter (pool too small; previous retained)",
+    "model (pool too small; previous retained)",
+    "youtuber (pool too small; previous retained)",
+    "dancer (pool too small; previous retained)",
+    "tv-presenter (pool too small; previous retained)",
+    "film-producer (pool too small; previous retained)",
+    "sitcom (pool too small; previous retained)",
+    "musical (pool too small; previous retained)",
+    "animated-character (pool too small; previous retained)",
+    "video-game-character (pool too small; previous retained)",
+    "swimmer (pool too small; previous retained)",
+    "cyclist (pool too small; previous retained)",
+    "baseball-player (pool too small; previous retained)",
+    "american-football-player (pool too small; previous retained)",
+    "ice-hockey-player (pool too small; previous retained)",
+    "racing-driver (pool too small; previous retained)",
+    "athlete (pool too small; previous retained)",
+    "social-network (pool too small; previous retained)",
+    "smartphone (pool too small; previous retained)"
   ],
   "failed": [
-    "painting: prompt time cap reached"
+    "town-square: prompt time cap reached",
+    "businessperson: prompt time cap reached",
+    "journalist: prompt time cap reached",
+    "fish: This operation was aborted",
+    "spider: prompt time cap reached"
   ],
-  "built": 1,
-  "unchanged": 125,
+  "built": 0,
+  "unchanged": 1,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {
-    "politician": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    }
-  }
+  "rejected": {}
 }
