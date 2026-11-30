@@ -1,20 +1,21 @@
 {
-  "stoppedAt": 24,
-  "skipped": [],
+  "stoppedAt": 81,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
+  ],
   "failed": [
-    "city: prompt time cap reached",
-    "island: prompt time cap reached",
-    "river: prompt time cap reached",
-    "mountain: prompt time cap reached",
-    "lake: prompt time cap reached",
-    "waterfall: prompt time cap reached",
-    "mountain-range: prompt time cap reached",
-    "peninsula: prompt time cap reached",
-    "glacier: prompt time cap reached",
-    "airport: prompt time cap reached"
+    "tower: prompt time cap reached",
+    "university: prompt time cap reached",
+    "star: prompt time cap reached",
+    "galaxy: prompt time cap reached",
+    "reptile: Wikidata retry limit reached",
+    "insect: Wikidata retry limit reached",
+    "dinosaur: Wikidata retry limit reached"
   ],
   "built": 0,
-  "unchanged": 14,
+  "unchanged": 47,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
