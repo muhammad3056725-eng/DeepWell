@@ -1,22 +1,9 @@
 {
-  "stoppedAt": 137,
-  "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)",
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)",
-    "superhero (pool too small; previous retained)",
-    "novel (pool too small; previous retained)",
-    "poem (pool too small; previous retained)"
-  ],
-  "failed": [
-    "reptile: Wikidata retry limit reached",
-    "insect: Wikidata retry limit reached",
-    "dinosaur: Wikidata retry limit reached"
-  ],
+  "stoppedAt": 196,
+  "skipped": [],
+  "failed": [],
   "built": 0,
-  "unchanged": 94,
+  "unchanged": 59,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
