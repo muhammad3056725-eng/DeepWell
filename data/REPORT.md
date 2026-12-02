@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-11-29 · Manifest version: 60
-Packs: 352 · Answers: 359,004 · Pack bytes: 24,659,907 (23.52 MiB) / 60 MiB
+Built: 2026-12-02 · Manifest version: 62
+Packs: 352 · Answers: 359,015 · Pack bytes: 24,677,521 (23.53 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -13,7 +13,7 @@ Packs: 352 · Answers: 359,004 · Pack bytes: 24,659,907 (23.52 MiB) / 60 MiB
 | Film & TV | 13 | 28618 | 980 |
 | Food | 14 | 6663 | 162 |
 | Games | 6 | 7862 | 815 |
-| Geography | 47 | 79740 | 1001 |
+| Geography | 47 | 79751 | 1001 |
 | History | 18 | 26597 | 957.5 |
 | Language | 10 | 5652 | 251.5 |
 | Literature | 12 | 26256 | 971 |
@@ -71,7 +71,14 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
+| capital | 1 | 0 |
+| volcano | 1 | 0 |
+| strait | 1 | 0 |
+| canyon | 2 | 0 |
+| archipelago | 6 | 0 |
+| world-heritage | 1 | 0 |
+| us-state | 1 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 24,659,907 bytes (23.52 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 24,677,521 bytes (23.53 MiB); budget 60 MiB.
