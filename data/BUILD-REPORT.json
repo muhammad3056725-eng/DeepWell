@@ -1,64 +1,90 @@
 {
-  "stoppedAt": 25,
-  "skipped": [],
-  "failed": [
-    "city: prompt time cap reached",
-    "river: prompt time cap reached",
-    "mountain: prompt time cap reached",
-    "waterfall: prompt time cap reached",
-    "peninsula: prompt time cap reached",
-    "museum: prompt time cap reached",
-    "airport: prompt time cap reached",
-    "stadium: prompt time cap reached"
+  "stoppedAt": 69,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)"
   ],
-  "built": 8,
-  "unchanged": 9,
+  "failed": [
+    "lighthouse: prompt time cap reached",
+    "tower: prompt time cap reached",
+    "university: prompt time cap reached",
+    "railway-station: prompt time cap reached",
+    "star: prompt time cap reached",
+    "galaxy: prompt time cap reached",
+    "asteroid: prompt time cap reached"
+  ],
+  "built": 12,
+  "unchanged": 23,
   "fallback": [],
   "previousRetained": [],
   "rejected": {
-    "capital": {
+    "skyscraper": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 2,
       "wrongClass": 0
     },
-    "volcano": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 1,
-      "wrongClass": 0
-    },
-    "national-park": {
+    "cathedral": {
       "invalid": 1,
       "blocked": 0,
-      "duplicate": 0,
+      "duplicate": 41,
       "wrongClass": 0
     },
-    "strait": {
+    "zoo": {
+      "invalid": 1,
+      "blocked": 0,
+      "duplicate": 1,
+      "wrongClass": 0
+    },
+    "amusement-park": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "canyon": {
+    "historical-country": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "archipelago": {
+    "space-telescope": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "us-state": {
+    "astronaut": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "world-heritage": {
+    "mineral": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "rock": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "unit": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "discipline": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "theory": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
