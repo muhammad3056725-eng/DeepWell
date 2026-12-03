@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-02 · Manifest version: 66
-Packs: 352 · Answers: 359,267 · Pack bytes: 25,257,130 (24.09 MiB) / 60 MiB
+Built: 2026-12-03 · Manifest version: 68
+Packs: 352 · Answers: 359,269 · Pack bytes: 25,258,215 (24.09 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -13,7 +13,7 @@ Packs: 352 · Answers: 359,267 · Pack bytes: 25,257,130 (24.09 MiB) / 60 MiB
 | Film & TV | 13 | 28626 | 980 |
 | Food | 14 | 6761 | 162 |
 | Games | 6 | 7862 | 815 |
-| Geography | 47 | 79783 | 1001 |
+| Geography | 47 | 79785 | 1001 |
 | History | 18 | 26624 | 957.5 |
 | Language | 10 | 5652 | 251.5 |
 | Literature | 12 | 26270 | 971.5 |
@@ -71,63 +71,11 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| unit-of-time | 1 | 0 |
-| mammal | 5 | 3 |
-| bird | 76 | 0 |
-| amphibian | 4 | 5 |
-| shark | 0 | 2 |
-| dog-breed | 2 | 0 |
-| music-genre | 1 | 0 |
-| band | 5 | 0 |
-| album | 9 | 0 |
-| song | 1 | 0 |
-| singer | 13 | 13 |
-| rapper | 3 | 1 |
-| composer | 24 | 24 |
-| guitarist | 1 | 0 |
-| pianist | 2 | 0 |
-| conductor | 2 | 0 |
-| film | 10 | 40 |
-| animated-film | 2 | 0 |
-| tv-series | 2 | 0 |
-| film-director | 14 | 14 |
-| actor | 13 | 13 |
-| comedian | 4 | 0 |
-| literary-genre | 1 | 0 |
-| comic-series | 1 | 0 |
-| manga | 2 | 0 |
-| writer | 3 | 3 |
-| novelist | 32 | 30 |
-| poet | 18 | 13 |
-| playwright | 3 | 0 |
-| art-movement | 3 | 0 |
-| architectural-style | 1 | 0 |
-| art-museum | 1 | 0 |
-| painter | 153 | 152 |
-| sculptor | 2 | 0 |
-| photographer | 5 | 0 |
-| battle | 3 | 2 |
-| dynasty | 2 | 0 |
-| revolution | 2 | 0 |
-| treaty | 1 | 0 |
-| archaeological-site | 5 | 0 |
-| monarch | 3 | 0 |
-| explorer | 1 | 0 |
-| philosopher | 26 | 22 |
-| inventor | 1 | 0 |
-| holiday | 1 | 0 |
-| festival | 5 | 0 |
-| sport | 1 | 0 |
-| football-club-world | 1 | 0 |
-| cricketer | 1 | 0 |
-| basketball-player | 4 | 0 |
-| chess-player | 1 | 0 |
-| boxer | 1 | 0 |
-| physicist | 1 | 0 |
-| mathematician | 2 | 0 |
-| food | 583 | 487 |
-| music-festival | 3 | 0 |
+| capital | 1 | 0 |
+| volcano | 1 | 0 |
+| national-park | 1 | 0 |
+| canyon | 1 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 25,257,130 bytes (24.09 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 25,258,215 bytes (24.09 MiB); budget 60 MiB.
