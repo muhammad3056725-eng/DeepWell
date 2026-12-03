@@ -1,68 +1,229 @@
 {
-  "stoppedAt": 77,
+  "stoppedAt": 222,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)"
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)",
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)",
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)"
   ],
-  "failed": [
-    "stadium: prompt time cap reached",
-    "bridge: prompt time cap reached",
-    "reptile: This operation was aborted",
-    "insect: This operation was aborted",
-    "dinosaur: Wikidata retry limit reached"
+  "failed": [],
+  "built": 34,
+  "unchanged": 102,
+  "fallback": [
+    "food",
+    "album",
+    "singer",
+    "politician"
   ],
-  "built": 8,
-  "unchanged": 37,
-  "fallback": [],
   "previousRetained": [],
   "rejected": {
-    "skyscraper": {
+    "shark": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "food": {
+      "invalid": 0,
+      "blocked": 1,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "band": {
+      "invalid": 3,
+      "blocked": 0,
+      "duplicate": 5,
+      "wrongClass": 0
+    },
+    "album": {
+      "invalid": 10,
+      "blocked": 0,
+      "duplicate": 38,
+      "wrongClass": 0
+    },
+    "song": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 2,
       "wrongClass": 0
     },
-    "cathedral": {
+    "singer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "composer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "film": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 30,
+      "wrongClass": 0
+    },
+    "film-director": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "actor": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "literary-genre": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "writer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "novelist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "poet": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "painter": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "battle": {
       "invalid": 1,
       "blocked": 0,
-      "duplicate": 41,
+      "duplicate": 2,
       "wrongClass": 0
     },
-    "lighthouse": {
+    "monarch": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "politician": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "footballer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 1,
+      "wrongClass": 0
+    },
+    "astronomer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "computer-scientist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "economist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 1,
+      "wrongClass": 0
+    },
+    "psychologist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "engineer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "ethnic-group": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "profession": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "dance": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "martial-art": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "legendary-creature": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "prophet": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "religious-text": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "video-game": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 3,
       "wrongClass": 0
     },
-    "asteroid": {
+    "video-game-developer": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "discipline": {
-      "invalid": 0,
+    "programming-language": {
+      "invalid": 2,
       "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "mammal": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 3,
-      "wrongClass": 0
-    },
-    "bird": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "amphibian": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
+      "duplicate": 11,
       "wrongClass": 0
     }
   }

@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-03 · Manifest version: 70
-Packs: 352 · Answers: 359,273 · Pack bytes: 25,262,082 (24.09 MiB) / 60 MiB
+Built: 2026-12-03 · Manifest version: 72
+Packs: 352 · Answers: 359,337 · Pack bytes: 25,458,273 (24.28 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -12,19 +12,19 @@ Packs: 352 · Answers: 359,273 · Pack bytes: 25,262,082 (24.09 MiB) / 60 MiB
 | Brands | 7 | 11787 | 978 |
 | Film & TV | 13 | 28626 | 980 |
 | Food | 14 | 6761 | 162 |
-| Games | 6 | 7862 | 815 |
+| Games | 6 | 7875 | 815.5 |
 | Geography | 47 | 79787 | 1001 |
-| History | 18 | 26624 | 957.5 |
-| Language | 10 | 5652 | 251.5 |
-| Literature | 12 | 26270 | 971.5 |
-| Music | 14 | 38744 | 1931.5 |
-| Mythology | 5 | 2922 | 589 |
+| History | 18 | 26625 | 957.5 |
+| Language | 10 | 5662 | 251.5 |
+| Literature | 12 | 26271 | 972 |
+| Music | 14 | 38751 | 1931.5 |
+| Mythology | 5 | 2930 | 593 |
 | Nature | 10 | 18961 | 664.5 |
-| People | 17 | 23003 | 1017 |
+| People | 17 | 23019 | 1018 |
 | Science | 10 | 7802 | 190 |
 | Space | 14 | 8779 | 306.5 |
 | Sports | 11 | 27154 | 1635 |
-| Technology | 10 | 5719 | 700 |
+| Technology | 10 | 5727 | 700 |
 | Transport | 4 | 4255 | 1078.5 |
 | Unknown | 115 | 9176 | 79 |
 
@@ -71,15 +71,41 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| skyscraper | 1 | 0 |
-| cathedral | 1 | 0 |
-| lighthouse | 2 | 0 |
-| asteroid | 41 | 41 |
-| discipline | 1 | 0 |
-| mammal | 3 | 3 |
-| bird | 76 | 0 |
-| amphibian | 2 | 5 |
+| shark | 0 | 2 |
+| band | 1 | 0 |
+| album | 5 | 0 |
+| song | 1 | 0 |
+| singer | 33 | 33 |
+| composer | 9 | 9 |
+| film | 2 | 32 |
+| film-director | 1 | 1 |
+| actor | 3 | 3 |
+| literary-genre | 1 | 0 |
+| writer | 7 | 7 |
+| novelist | 10 | 10 |
+| poet | 15 | 15 |
+| painter | 1 | 1 |
+| battle | 0 | 1 |
+| monarch | 1 | 0 |
+| politician | 192 | 192 |
+| footballer | 20 | 21 |
+| astronomer | 1 | 0 |
+| computer-scientist | 3 | 0 |
+| economist | 2 | 0 |
+| psychologist | 1 | 0 |
+| engineer | 9 | 0 |
+| ethnic-group | 4 | 0 |
+| profession | 1 | 2 |
+| prophet | 1 | 0 |
+| religious-text | 3 | 0 |
+| video-game | 14 | 2 |
+| video-game-developer | 1 | 0 |
+| programming-language | 8 | 0 |
+| food | 0 | 1 |
+| dance | 1 | 0 |
+| martial-art | 4 | 0 |
+| legendary-creature | 4 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 25,262,082 bytes (24.09 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 25,458,273 bytes (24.28 MiB); budget 60 MiB.
