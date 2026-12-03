@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-03 · Manifest version: 68
-Packs: 352 · Answers: 359,269 · Pack bytes: 25,258,215 (24.09 MiB) / 60 MiB
+Built: 2026-12-03 · Manifest version: 70
+Packs: 352 · Answers: 359,273 · Pack bytes: 25,262,082 (24.09 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -13,15 +13,15 @@ Packs: 352 · Answers: 359,269 · Pack bytes: 25,258,215 (24.09 MiB) / 60 MiB
 | Film & TV | 13 | 28626 | 980 |
 | Food | 14 | 6761 | 162 |
 | Games | 6 | 7862 | 815 |
-| Geography | 47 | 79785 | 1001 |
+| Geography | 47 | 79787 | 1001 |
 | History | 18 | 26624 | 957.5 |
 | Language | 10 | 5652 | 251.5 |
 | Literature | 12 | 26270 | 971.5 |
 | Music | 14 | 38744 | 1931.5 |
 | Mythology | 5 | 2922 | 589 |
-| Nature | 10 | 18960 | 664.5 |
+| Nature | 10 | 18961 | 664.5 |
 | People | 17 | 23003 | 1017 |
-| Science | 10 | 7801 | 190 |
+| Science | 10 | 7802 | 190 |
 | Space | 14 | 8779 | 306.5 |
 | Sports | 11 | 27154 | 1635 |
 | Technology | 10 | 5719 | 700 |
@@ -71,11 +71,15 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| capital | 1 | 0 |
-| volcano | 1 | 0 |
-| national-park | 1 | 0 |
-| canyon | 1 | 0 |
+| skyscraper | 1 | 0 |
+| cathedral | 1 | 0 |
+| lighthouse | 2 | 0 |
+| asteroid | 41 | 41 |
+| discipline | 1 | 0 |
+| mammal | 3 | 3 |
+| bird | 76 | 0 |
+| amphibian | 2 | 5 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 25,258,215 bytes (24.09 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 25,262,082 bytes (24.09 MiB); budget 60 MiB.

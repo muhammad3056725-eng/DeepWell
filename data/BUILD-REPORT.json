@@ -1,42 +1,65 @@
 {
-  "stoppedAt": 24,
-  "skipped": [],
-  "failed": [
-    "city: prompt time cap reached",
-    "island: prompt time cap reached",
-    "river: prompt time cap reached",
-    "mountain: prompt time cap reached",
-    "lake: prompt time cap reached",
-    "waterfall: prompt time cap reached",
-    "mountain-range: prompt time cap reached",
-    "peninsula: prompt time cap reached",
-    "bay: prompt time cap reached",
-    "museum: prompt time cap reached"
+  "stoppedAt": 77,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
   ],
-  "built": 4,
-  "unchanged": 10,
+  "failed": [
+    "stadium: prompt time cap reached",
+    "bridge: prompt time cap reached",
+    "reptile: This operation was aborted",
+    "insect: This operation was aborted",
+    "dinosaur: Wikidata retry limit reached"
+  ],
+  "built": 8,
+  "unchanged": 37,
   "fallback": [],
   "previousRetained": [],
   "rejected": {
-    "capital": {
+    "skyscraper": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 2,
       "wrongClass": 0
     },
-    "volcano": {
-      "invalid": 0,
+    "cathedral": {
+      "invalid": 1,
       "blocked": 0,
-      "duplicate": 1,
+      "duplicate": 41,
       "wrongClass": 0
     },
-    "national-park": {
-      "invalid": 1,
+    "lighthouse": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 3,
+      "wrongClass": 0
+    },
+    "asteroid": {
+      "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "canyon": {
+    "discipline": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "mammal": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 3,
+      "wrongClass": 0
+    },
+    "bird": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "amphibian": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
