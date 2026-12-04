@@ -1,29 +1,25 @@
 {
-  "stoppedAt": 105,
+  "stoppedAt": 244,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)",
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)"
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)",
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)",
+    "temple (pool too small; previous retained)"
   ],
-  "failed": [
-    "railway-station: prompt time cap reached",
-    "mammal: prompt time cap reached",
-    "reptile: Wikidata retry limit reached",
-    "insect: This operation was aborted",
-    "dinosaur: Wikidata retry limit reached",
-    "food: prompt time cap reached"
-  ],
+  "failed": [],
   "built": 1,
-  "unchanged": 63,
+  "unchanged": 130,
   "fallback": [],
   "previousRetained": [],
   "rejected": {
-    "bird": {
-      "invalid": 0,
+    "film": {
+      "invalid": 1,
       "blocked": 0,
-      "duplicate": 0,
+      "duplicate": 2,
       "wrongClass": 0
     }
   }
