@@ -1,14 +1,30 @@
 {
-  "stoppedAt": 30,
-  "skipped": [],
-  "failed": [
-    "mountain-range: prompt time cap reached",
-    "airport: prompt time cap reached",
-    "castle: prompt time cap reached"
+  "stoppedAt": 105,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)",
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)"
   ],
-  "built": 0,
-  "unchanged": 27,
+  "failed": [
+    "railway-station: prompt time cap reached",
+    "mammal: prompt time cap reached",
+    "reptile: Wikidata retry limit reached",
+    "insect: This operation was aborted",
+    "dinosaur: Wikidata retry limit reached",
+    "food: prompt time cap reached"
+  ],
+  "built": 1,
+  "unchanged": 63,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {}
+  "rejected": {
+    "bird": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    }
+  }
 }

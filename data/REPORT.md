@@ -1,6 +1,6 @@
 # DEEPWELL data report
 
-Built: 2026-12-03 · Manifest version: 74
+Built: 2026-12-04 · Manifest version: 76
 Packs: 358 · Answers: 376,133 · Pack bytes: 26,227,499 (25.01 MiB) / 60 MiB
 
 ## Category coverage
@@ -71,6 +71,7 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
+| bird | 70 | 0 |
 
 ## Repository size check
 
