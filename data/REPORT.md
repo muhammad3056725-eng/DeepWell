@@ -71,14 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| mobile-app | 1 | 0 |
-| car-model | 3 | 0 |
-| businessperson | 3718 | 0 |
-| dancer | 1852 | 0 |
-| model | 5918 | 0 |
-| scientist | 950 | 0 |
-| singer-songwriter | 3432 | 0 |
-| youtuber | 922 | 0 |
 
 ## Repository size check
 

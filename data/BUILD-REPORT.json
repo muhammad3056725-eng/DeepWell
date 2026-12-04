@@ -1,70 +1,14 @@
 {
-  "stoppedAt": 258,
-  "skipped": [
-    "church (pool too small; previous retained)",
-    "forest (pool too small; previous retained)"
-  ],
+  "stoppedAt": 30,
+  "skipped": [],
   "failed": [
-    "company: prompt time cap reached",
-    "palace: prompt time cap reached",
-    "temple: prompt time cap reached",
-    "canal: prompt time cap reached",
-    "town-square: prompt time cap reached",
-    "musician: prompt time cap reached",
-    "journalist: prompt time cap reached"
+    "mountain-range: prompt time cap reached",
+    "airport: prompt time cap reached",
+    "castle: prompt time cap reached"
   ],
-  "built": 8,
-  "unchanged": 19,
+  "built": 0,
+  "unchanged": 27,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {
-    "mobile-app": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "car-model": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 3,
-      "wrongClass": 0
-    },
-    "scientist": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "singer-songwriter": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "businessperson": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 1,
-      "wrongClass": 0
-    },
-    "model": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "youtuber": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "dancer": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    }
-  }
+  "rejected": {}
 }
