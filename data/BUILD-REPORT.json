@@ -1,48 +1,10 @@
 {
-  "stoppedAt": null,
-  "skipped": [
-    "canal (pool too small; previous retained)",
-    "town-square (pool too small; previous retained)",
-    "musician (pool too small; previous retained)",
-    "tv-presenter (pool too small; previous retained)",
-    "film-producer (pool too small; previous retained)",
-    "sitcom (pool too small; previous retained)",
-    "musical (pool too small; previous retained)",
-    "animated-character (pool too small; previous retained)",
-    "video-game-character (pool too small; previous retained)",
-    "swimmer (pool too small; previous retained)",
-    "cyclist (pool too small; previous retained)",
-    "baseball-player (pool too small; previous retained)",
-    "american-football-player (pool too small; previous retained)",
-    "ice-hockey-player (pool too small; previous retained)",
-    "racing-driver (pool too small; previous retained)",
-    "athlete (pool too small; previous retained)",
-    "social-network (pool too small; previous retained)",
-    "smartphone (pool too small; previous retained)",
-    "fish (pool too small; previous retained)",
-    "spider (pool too small; previous retained)"
-  ],
-  "failed": [
-    "church: prompt time cap reached",
-    "beach: prompt time cap reached",
-    "forest: prompt time cap reached"
-  ],
-  "built": 2,
-  "unchanged": 7,
+  "stoppedAt": 30,
+  "skipped": [],
+  "failed": [],
+  "built": 0,
+  "unchanged": 30,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {
-    "journalist": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "screenwriter": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    }
-  }
+  "rejected": {}
 }
