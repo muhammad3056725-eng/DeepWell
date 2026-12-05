@@ -1,9 +1,18 @@
 {
-  "stoppedAt": 30,
-  "skipped": [],
-  "failed": [],
+  "stoppedAt": 99,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
+  ],
+  "failed": [
+    "reptile: Wikidata retry limit reached",
+    "insect: Wikidata retry limit reached",
+    "dinosaur: Wikidata retry limit reached",
+    "food: prompt time cap reached"
+  ],
   "built": 0,
-  "unchanged": 30,
+  "unchanged": 62,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
