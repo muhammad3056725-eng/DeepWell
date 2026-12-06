@@ -1,15 +1,21 @@
 {
-  "stoppedAt": 171,
+  "stoppedAt": 247,
   "skipped": [
-    "poem (pool too small; previous retained)"
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)",
+    "church (pool too small; previous retained)"
   ],
   "failed": [
-    "painting: Wikidata retry limit reached",
-    "painter: prompt time cap reached",
-    "basketball-player: prompt time cap reached"
+    "economist: prompt time cap reached",
+    "ship-type: prompt time cap reached",
+    "palace: prompt time cap reached",
+    "temple: prompt time cap reached",
+    "beach: prompt time cap reached"
   ],
   "built": 0,
-  "unchanged": 44,
+  "unchanged": 66,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
