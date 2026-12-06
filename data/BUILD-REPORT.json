@@ -1,22 +1,16 @@
 {
-  "stoppedAt": 243,
-  "skipped": [
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)",
-    "superhero (pool too small; previous retained)",
-    "novel (pool too small; previous retained)",
-    "poem (pool too small; previous retained)",
-    "saint (pool too small; previous retained)",
-    "infectious-disease (pool too small; previous retained)",
-    "video-game-console (pool too small; previous retained)",
-    "pokemon (pool too small; previous retained)"
-  ],
+  "stoppedAt": 24,
+  "skipped": [],
   "failed": [
-    "writer: prompt time cap reached",
-    "painting: prompt time cap reached"
+    "city: prompt time cap reached",
+    "river: prompt time cap reached",
+    "waterfall: prompt time cap reached",
+    "mountain-range: prompt time cap reached",
+    "peninsula: prompt time cap reached",
+    "bay: prompt time cap reached"
   ],
   "built": 0,
-  "unchanged": 133,
+  "unchanged": 18,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
