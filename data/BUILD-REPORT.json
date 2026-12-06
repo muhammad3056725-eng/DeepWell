@@ -1,16 +1,15 @@
 {
-  "stoppedAt": 24,
-  "skipped": [],
+  "stoppedAt": 74,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)"
+  ],
   "failed": [
-    "city: prompt time cap reached",
-    "river: prompt time cap reached",
-    "waterfall: prompt time cap reached",
-    "mountain-range: prompt time cap reached",
-    "peninsula: prompt time cap reached",
-    "bay: prompt time cap reached"
+    "mammal: prompt time cap reached",
+    "reptile: This operation was aborted"
   ],
   "built": 0,
-  "unchanged": 18,
+  "unchanged": 46,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
