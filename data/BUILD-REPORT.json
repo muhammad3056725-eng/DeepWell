@@ -1,12 +1,20 @@
 {
-  "stoppedAt": 32,
-  "skipped": [],
+  "stoppedAt": 117,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)",
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)"
+  ],
   "failed": [
-    "river: prompt time cap reached",
-    "lake: prompt time cap reached"
+    "railway-station: prompt time cap reached",
+    "reptile: Wikidata retry limit reached",
+    "insect: This operation was aborted",
+    "dinosaur: Wikidata retry limit reached"
   ],
   "built": 0,
-  "unchanged": 30,
+  "unchanged": 76,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
