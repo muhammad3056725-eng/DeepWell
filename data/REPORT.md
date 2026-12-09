@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-09 · Manifest version: 82
-Packs: 358 · Answers: 376,229 · Pack bytes: 26,286,835 (25.07 MiB) / 60 MiB
+Built: 2026-12-09 · Manifest version: 84
+Packs: 358 · Answers: 376,336 · Pack bytes: 26,310,405 (25.09 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -11,18 +11,18 @@ Packs: 358 · Answers: 376,229 · Pack bytes: 26,286,835 (25.07 MiB) / 60 MiB
 | Body | 5 | 1768 | 313 |
 | Brands | 7 | 11790 | 978 |
 | Film & TV | 13 | 28684 | 980 |
-| Food | 14 | 6761 | 162 |
+| Food | 14 | 6763 | 162 |
 | Games | 6 | 7875 | 815.5 |
-| Geography | 47 | 79814 | 1001 |
+| Geography | 47 | 79869 | 1001 |
 | History | 18 | 26625 | 957.5 |
 | Language | 10 | 5662 | 251.5 |
 | Literature | 12 | 26271 | 972 |
-| Music | 15 | 42183 | 2558 |
+| Music | 15 | 42216 | 2558 |
 | Mythology | 5 | 2930 | 593 |
-| Nature | 10 | 18961 | 664.5 |
+| Nature | 10 | 18964 | 665.5 |
 | People | 22 | 36390 | 1026.5 |
-| Science | 10 | 7802 | 190 |
-| Space | 14 | 8779 | 306.5 |
+| Science | 10 | 7809 | 190 |
+| Space | 14 | 8786 | 306.5 |
 | Sports | 11 | 27154 | 1635 |
 | Technology | 10 | 5728 | 700 |
 | Transport | 4 | 4255 | 1078.5 |
@@ -71,19 +71,32 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| capital | 1 | 0 |
-| city | 29 | 32 |
-| volcano | 1 | 0 |
-| waterfall | 6 | 0 |
-| national-park | 3 | 0 |
-| glacier | 2 | 0 |
-| canyon | 1 | 0 |
-| world-heritage | 6 | 0 |
-| stadium | 23 | 30 |
-| skyscraper | 12 | 0 |
-| cathedral | 1 | 0 |
-| lighthouse | 1 | 0 |
+| tower | 44 | 0 |
+| zoo | 8 | 0 |
+| amusement-park | 1 | 0 |
+| historical-country | 2 | 0 |
+| asteroid | 15 | 15 |
+| space-probe | 1 | 0 |
+| space-telescope | 1 | 0 |
+| exoplanet | 5 | 0 |
+| mineral | 10 | 10 |
+| discipline | 7 | 0 |
+| mammal | 3 | 3 |
+| bird | 76 | 0 |
+| amphibian | 2 | 5 |
+| shark | 0 | 2 |
+| dog-breed | 2 | 0 |
+| dish | 2 | 0 |
+| music-genre | 1 | 0 |
+| band | 11 | 0 |
+| album | 15 | 0 |
+| song | 2 | 0 |
+| singer | 15 | 15 |
+| rapper | 2 | 0 |
+| composer | 10 | 10 |
+| food | 22 | 24 |
+| music-festival | 2 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 26,286,835 bytes (25.07 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 26,310,405 bytes (25.09 MiB); budget 60 MiB.

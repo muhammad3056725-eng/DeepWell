@@ -1,85 +1,173 @@
 {
-  "stoppedAt": 31,
-  "skipped": [],
-  "failed": [
-    "peninsula: prompt time cap reached",
-    "airport: prompt time cap reached"
+  "stoppedAt": 107,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)",
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)"
   ],
-  "built": 12,
-  "unchanged": 17,
-  "fallback": [],
+  "failed": [
+    "galaxy: prompt time cap reached",
+    "reptile: This operation was aborted",
+    "insect: This operation was aborted",
+    "dinosaur: This operation was aborted"
+  ],
+  "built": 25,
+  "unchanged": 42,
+  "fallback": [
+    "tower"
+  ],
   "previousRetained": [],
   "rejected": {
-    "capital": {
+    "tower": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 2,
+      "duplicate": 0,
       "wrongClass": 0
     },
-    "city": {
-      "invalid": 0,
+    "zoo": {
+      "invalid": 1,
       "blocked": 0,
-      "duplicate": 3,
+      "duplicate": 1,
       "wrongClass": 0
     },
-    "volcano": {
+    "amusement-park": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "waterfall": {
-      "invalid": 2,
-      "blocked": 0,
-      "duplicate": 2,
-      "wrongClass": 0
-    },
-    "national-park": {
-      "invalid": 1,
+    "historical-country": {
+      "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "glacier": {
-      "invalid": 1,
+    "asteroid": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "space-probe": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "space-telescope": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "exoplanet": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "mineral": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "discipline": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "mammal": {
+      "invalid": 0,
       "blocked": 0,
       "duplicate": 3,
       "wrongClass": 0
     },
-    "canyon": {
+    "bird": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "world-heritage": {
+    "amphibian": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "stadium": {
+    "shark": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 7,
+      "duplicate": 0,
       "wrongClass": 0
     },
-    "skyscraper": {
+    "dog-breed": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "food": {
+      "invalid": 0,
+      "blocked": 1,
+      "duplicate": 1,
+      "wrongClass": 0
+    },
+    "dish": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "music-genre": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "band": {
+      "invalid": 3,
+      "blocked": 0,
+      "duplicate": 5,
+      "wrongClass": 0
+    },
+    "album": {
+      "invalid": 10,
+      "blocked": 0,
+      "duplicate": 38,
+      "wrongClass": 0
+    },
+    "song": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 2,
       "wrongClass": 0
     },
-    "cathedral": {
-      "invalid": 1,
-      "blocked": 0,
-      "duplicate": 41,
-      "wrongClass": 0
-    },
-    "lighthouse": {
+    "music-festival": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 3,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "singer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "rapper": {
+      "invalid": 1,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "composer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
       "wrongClass": 0
     }
   }
