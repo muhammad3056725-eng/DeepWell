@@ -1,170 +1,351 @@
 {
-  "stoppedAt": 107,
+  "stoppedAt": 243,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)",
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)"
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)",
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)"
   ],
   "failed": [
-    "galaxy: prompt time cap reached",
-    "reptile: This operation was aborted",
-    "insect: This operation was aborted",
-    "dinosaur: This operation was aborted"
+    "writer: prompt time cap reached"
   ],
-  "built": 25,
-  "unchanged": 42,
+  "built": 55,
+  "unchanged": 73,
   "fallback": [
-    "tower"
+    "film",
+    "painter",
+    "politician"
   ],
   "previousRetained": [],
   "rejected": {
-    "tower": {
+    "guitarist": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "zoo": {
+    "pianist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "conductor": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "film": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 31,
+      "wrongClass": 0
+    },
+    "animated-film": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "tv-series": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 24,
+      "wrongClass": 0
+    },
+    "film-director": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "actor": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "comedian": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "novelist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "poet": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "playwright": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "painter": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "sculptor": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "photographer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "architect": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "fashion-designer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "war": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 1,
+      "wrongClass": 0
+    },
+    "battle": {
       "invalid": 1,
       "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "dynasty": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "treaty": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "archaeological-site": {
+      "invalid": 0,
+      "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "amusement-park": {
+    "ideology": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "explorer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "politician": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "philosopher": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "inventor": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "festival": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "footballer": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "historical-country": {
+    "tennis-player": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "asteroid": {
+    "basketball-player": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "space-probe": {
+    "chess-player": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "space-telescope": {
+    "boxer": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "exoplanet": {
+    "physicist": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "mineral": {
+    "chemist": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "discipline": {
+    "mathematician": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "mammal": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 3,
-      "wrongClass": 0
-    },
-    "bird": {
+    "biologist": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "amphibian": {
+    "economist": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "shark": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "dog-breed": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "food": {
-      "invalid": 0,
-      "blocked": 1,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "dish": {
+    "psychologist": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "music-genre": {
+    "engineer": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "band": {
-      "invalid": 3,
-      "blocked": 0,
-      "duplicate": 5,
-      "wrongClass": 0
-    },
-    "album": {
-      "invalid": 10,
-      "blocked": 0,
-      "duplicate": 38,
-      "wrongClass": 0
-    },
-    "song": {
+    "ethnic-group": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 2,
       "wrongClass": 0
     },
-    "music-festival": {
+    "profession": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "singer": {
+    "deity": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "rapper": {
-      "invalid": 1,
+    "legendary-creature": {
+      "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "composer": {
+    "mythological-character": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 1,
+      "wrongClass": 0
+    },
+    "religious-text": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "mental-disorder": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "video-game": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 4,
+      "wrongClass": 0
+    },
+    "board-game": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "toy": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "programming-language": {
+      "invalid": 2,
+      "blocked": 0,
+      "duplicate": 11,
+      "wrongClass": 0
+    },
+    "company": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "car-model": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 3,
+      "wrongClass": 0
+    },
+    "airline": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "aircraft-model": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
