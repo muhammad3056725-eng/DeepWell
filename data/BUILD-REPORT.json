@@ -1,10 +1,25 @@
 {
-  "stoppedAt": 29,
-  "skipped": [],
-  "failed": [],
-  "built": 0,
-  "unchanged": 29,
+  "stoppedAt": 95,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
+  ],
+  "failed": [
+    "reptile: This operation was aborted",
+    "insect: This operation was aborted",
+    "dinosaur: This operation was aborted"
+  ],
+  "built": 1,
+  "unchanged": 59,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {}
+  "rejected": {
+    "bird": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    }
+  }
 }
