@@ -71,60 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| guitarist | 4 | 0 |
-| pianist | 3 | 0 |
-| conductor | 5 | 0 |
-| film | 99 | 130 |
-| animated-film | 4 | 0 |
-| tv-series | 7 | 0 |
-| film-director | 11 | 11 |
-| actor | 13 | 13 |
-| comedian | 2 | 0 |
-| novelist | 15 | 15 |
-| poet | 9 | 9 |
-| playwright | 3 | 0 |
-| painter | 1 | 1 |
-| sculptor | 2 | 0 |
-| photographer | 2 | 0 |
-| architect | 2 | 0 |
-| fashion-designer | 2 | 0 |
-| battle | 3 | 1 |
-| dynasty | 2 | 0 |
-| treaty | 4 | 0 |
-| archaeological-site | 31 | 0 |
-| ideology | 1 | 0 |
-| explorer | 7 | 0 |
-| politician | 2359 | 2359 |
-| philosopher | 7 | 7 |
-| inventor | 4 | 0 |
-| festival | 1 | 0 |
-| footballer | 9 | 10 |
-| tennis-player | 2 | 0 |
-| basketball-player | 2 | 1 |
-| chess-player | 1 | 0 |
-| boxer | 2 | 0 |
-| physicist | 4 | 0 |
-| chemist | 1 | 0 |
-| mathematician | 4 | 0 |
-| biologist | 6 | 0 |
-| economist | 1 | 0 |
-| psychologist | 1 | 0 |
-| engineer | 7 | 0 |
-| ethnic-group | 5 | 0 |
-| profession | 1 | 2 |
-| deity | 1 | 0 |
-| mythological-character | 1 | 0 |
-| religious-text | 8 | 0 |
-| mental-disorder | 1 | 0 |
-| video-game | 2 | 0 |
-| board-game | 1 | 0 |
-| toy | 1 | 0 |
-| programming-language | 2 | 0 |
-| company | 30 | 30 |
-| airline | 5 | 0 |
-| aircraft-model | 1 | 0 |
-| legendary-creature | 4 | 0 |
-| car-model | 6 | 0 |
 
 ## Repository size check
 
