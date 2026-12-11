@@ -71,8 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| journalist | 6 | 0 |
-| screenwriter | 29 | 0 |
 
 ## Repository size check
 
