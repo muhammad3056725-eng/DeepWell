@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-10 · Manifest version: 88
-Packs: 358 · Answers: 376,494 · Pack bytes: 26,578,981 (25.35 MiB) / 60 MiB
+Built: 2026-12-11 · Manifest version: 90
+Packs: 358 · Answers: 376,494 · Pack bytes: 26,579,094 (25.35 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -47,7 +47,6 @@ Packs: 358 · Answers: 376,494 · Pack bytes: 26,578,981 (25.35 MiB) / 60 MiB
 | capital | 2 | 0.9% |
 | album | 48 | 0.8% |
 | tv-series | 24 | 0.6% |
-| film | 31 | 0.5% |
 | song | 2 | 0.2% |
 | band | 8 | 0.2% |
 | mountain-range | 9 | 0.1% |
@@ -62,6 +61,7 @@ Packs: 358 · Answers: 376,494 · Pack bytes: 26,578,981 (25.35 MiB) / 60 MiB
 | ethnic-group | 2 | 0.1% |
 | zoo | 2 | 0.1% |
 | glacier | 4 | 0.1% |
+| car-model | 3 | 0.1% |
 
 ## Fallback packs
 
@@ -71,8 +71,8 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| bird | 61 | 0 |
+| film | 3 | 6 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 26,578,981 bytes (25.35 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 26,579,094 bytes (25.35 MiB); budget 60 MiB.
