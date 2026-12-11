@@ -1,21 +1,46 @@
 {
-  "stoppedAt": 245,
+  "stoppedAt": null,
   "skipped": [
-    "saint (pool too small; previous retained)",
-    "infectious-disease (pool too small; previous retained)",
-    "video-game-console (pool too small; previous retained)",
-    "pokemon (pool too small; previous retained)",
-    "temple (pool too small; previous retained)"
+    "musician (pool too small; previous retained)",
+    "tv-presenter (pool too small; previous retained)",
+    "film-producer (pool too small; previous retained)",
+    "sitcom (pool too small; previous retained)",
+    "musical (pool too small; previous retained)",
+    "animated-character (pool too small; previous retained)",
+    "video-game-character (pool too small; previous retained)",
+    "swimmer (pool too small; previous retained)",
+    "cyclist (pool too small; previous retained)",
+    "baseball-player (pool too small; previous retained)",
+    "american-football-player (pool too small; previous retained)",
+    "ice-hockey-player (pool too small; previous retained)",
+    "racing-driver (pool too small; previous retained)",
+    "athlete (pool too small; previous retained)",
+    "social-network (pool too small; previous retained)",
+    "smartphone (pool too small; previous retained)",
+    "fish (pool too small; previous retained)",
+    "spider (pool too small; previous retained)"
   ],
   "failed": [
-    "footballer: prompt time cap reached",
-    "ship-type: prompt time cap reached",
-    "palace: prompt time cap reached",
-    "church: prompt time cap reached"
+    "forest: prompt time cap reached",
+    "canal: prompt time cap reached",
+    "town-square: prompt time cap reached"
   ],
-  "built": 0,
-  "unchanged": 76,
+  "built": 2,
+  "unchanged": 8,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {}
+  "rejected": {
+    "journalist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "screenwriter": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    }
+  }
 }
