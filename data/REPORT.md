@@ -71,7 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| film | 3 | 6 |
 
 ## Repository size check
 

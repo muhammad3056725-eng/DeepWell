@@ -1,28 +1,21 @@
 {
-  "stoppedAt": 160,
+  "stoppedAt": 245,
   "skipped": [
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)",
-    "superhero (pool too small; previous retained)",
-    "novel (pool too small; previous retained)",
-    "poem (pool too small; previous retained)"
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)",
+    "temple (pool too small; previous retained)"
   ],
   "failed": [
-    "painting: prompt time cap reached",
-    "politician: prompt time cap reached"
+    "footballer: prompt time cap reached",
+    "ship-type: prompt time cap reached",
+    "palace: prompt time cap reached",
+    "church: prompt time cap reached"
   ],
-  "built": 1,
-  "unchanged": 57,
-  "fallback": [
-    "film"
-  ],
+  "built": 0,
+  "unchanged": 76,
+  "fallback": [],
   "previousRetained": [],
-  "rejected": {
-    "film": {
-      "invalid": 1,
-      "blocked": 0,
-      "duplicate": 2,
-      "wrongClass": 0
-    }
-  }
+  "rejected": {}
 }
