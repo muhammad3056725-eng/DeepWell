@@ -71,7 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| politician | 42 | 42 |
 
 ## Repository size check
 
