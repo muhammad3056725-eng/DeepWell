@@ -1,20 +1,21 @@
 {
-  "stoppedAt": 25,
-  "skipped": [],
+  "stoppedAt": 68,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)"
+  ],
   "failed": [
-    "city: prompt time cap reached",
-    "island: prompt time cap reached",
-    "waterfall: prompt time cap reached",
-    "mountain-range: prompt time cap reached",
-    "peninsula: prompt time cap reached",
-    "bay: prompt time cap reached",
-    "glacier: prompt time cap reached",
-    "museum: prompt time cap reached",
-    "airport: prompt time cap reached",
-    "stadium: prompt time cap reached"
+    "bridge: prompt time cap reached",
+    "castle: prompt time cap reached",
+    "dam: prompt time cap reached",
+    "tower: prompt time cap reached",
+    "railway-station: prompt time cap reached",
+    "star: prompt time cap reached",
+    "galaxy: prompt time cap reached",
+    "asteroid: prompt time cap reached"
   ],
   "built": 0,
-  "unchanged": 15,
+  "unchanged": 33,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
