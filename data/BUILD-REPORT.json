@@ -1,9 +1,21 @@
 {
-  "stoppedAt": 28,
-  "skipped": [],
-  "failed": [],
+  "stoppedAt": 71,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)"
+  ],
+  "failed": [
+    "mosque: prompt time cap reached",
+    "dam: prompt time cap reached",
+    "tower: prompt time cap reached",
+    "railway-station: prompt time cap reached",
+    "star: prompt time cap reached",
+    "galaxy: prompt time cap reached",
+    "asteroid: prompt time cap reached",
+    "mammal: This operation was aborted"
+  ],
   "built": 0,
-  "unchanged": 28,
+  "unchanged": 33,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
