@@ -1,18 +1,9 @@
 {
-  "stoppedAt": null,
-  "skipped": [
-    "american-football-player (pool too small; previous retained)",
-    "ice-hockey-player (pool too small; previous retained)",
-    "racing-driver (pool too small; previous retained)",
-    "athlete (pool too small; previous retained)",
-    "social-network (pool too small; previous retained)",
-    "smartphone (pool too small; previous retained)",
-    "fish (pool too small; previous retained)",
-    "spider (pool too small; previous retained)"
-  ],
+  "stoppedAt": 28,
+  "skipped": [],
   "failed": [],
   "built": 0,
-  "unchanged": 0,
+  "unchanged": 28,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
