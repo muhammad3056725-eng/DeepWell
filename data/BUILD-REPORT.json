@@ -1,20 +1,32 @@
 {
-  "stoppedAt": 160,
+  "stoppedAt": 268,
   "skipped": [
-    "flowering-plant (pool too small; previous retained)",
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)",
-    "superhero (pool too small; previous retained)",
-    "novel (pool too small; previous retained)",
-    "poem (pool too small; previous retained)"
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)",
+    "temple (pool too small; previous retained)",
+    "church (pool too small; previous retained)",
+    "forest (pool too small; previous retained)",
+    "canal (pool too small; previous retained)",
+    "town-square (pool too small; previous retained)",
+    "musician (pool too small; previous retained)",
+    "tv-presenter (pool too small; previous retained)",
+    "film-producer (pool too small; previous retained)",
+    "sitcom (pool too small; previous retained)",
+    "musical (pool too small; previous retained)",
+    "animated-character (pool too small; previous retained)",
+    "video-game-character (pool too small; previous retained)",
+    "swimmer (pool too small; previous retained)",
+    "cyclist (pool too small; previous retained)",
+    "baseball-player (pool too small; previous retained)"
   ],
   "failed": [
-    "reptile: This operation was aborted",
-    "insect: This operation was aborted",
-    "dinosaur: This operation was aborted"
+    "footballer: prompt time cap reached",
+    "palace: prompt time cap reached"
   ],
   "built": 0,
-  "unchanged": 83,
+  "unchanged": 87,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
