@@ -1,21 +1,20 @@
 {
-  "stoppedAt": 115,
+  "stoppedAt": 171,
   "skipped": [
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)"
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)"
   ],
   "failed": [
-    "bird: prompt time cap reached",
-    "reptile: This operation was aborted",
-    "amphibian: prompt time cap reached",
-    "insect: This operation was aborted",
-    "flowering-plant: prompt time cap reached",
-    "dinosaur: This operation was aborted",
-    "album: prompt time cap reached",
-    "composer: prompt time cap reached"
+    "actor: prompt time cap reached",
+    "writer: prompt time cap reached",
+    "painting: prompt time cap reached",
+    "painter: prompt time cap reached",
+    "politician: prompt time cap reached",
+    "basketball-player: prompt time cap reached"
   ],
   "built": 0,
-  "unchanged": 34,
+  "unchanged": 47,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
