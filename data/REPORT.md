@@ -1,23 +1,23 @@
 # DEEPWELL data report
 
-Built: 2026-12-16 · Manifest version: 98
-Packs: 358 · Answers: 381,544 · Pack bytes: 26,957,533 (25.71 MiB) / 60 MiB
+Built: 2026-12-16 · Manifest version: 100
+Packs: 358 · Answers: 381,624 · Pack bytes: 26,984,378 (25.73 MiB) / 60 MiB
 
 ## Category coverage
 
 | Category | Questions | Answers | Median pool |
 |---|---:|---:|---:|
-| Art | 10 | 17629 | 985 |
+| Art | 10 | 17641 | 985.5 |
 | Body | 5 | 1769 | 313 |
 | Brands | 7 | 11796 | 978 |
-| Film & TV | 13 | 28726 | 980 |
+| Film & TV | 13 | 28740 | 980 |
 | Food | 14 | 6764 | 162.5 |
 | Games | 6 | 7879 | 815.5 |
 | Geography | 47 | 84877 | 1001 |
-| History | 18 | 26678 | 958 |
+| History | 18 | 26698 | 958 |
 | Language | 10 | 5668 | 251.5 |
-| Literature | 12 | 26274 | 972 |
-| Music | 15 | 42228 | 2563 |
+| Literature | 12 | 26286 | 972.5 |
+| Music | 15 | 42250 | 2566 |
 | Mythology | 5 | 2944 | 597 |
 | Nature | 10 | 18964 | 665.5 |
 | People | 22 | 36420 | 1030 |
@@ -55,13 +55,13 @@ Packs: 358 · Answers: 381,544 · Pack bytes: 26,957,533 (25.71 MiB) / 60 MiB
 | architectural-style | 1 | 0.1% |
 | stadium | 7 | 0.1% |
 | war | 1 | 0.1% |
-| sculpture | 1 | 0.1% |
 | art-museum | 1 | 0.1% |
 | ethnic-group | 2 | 0.1% |
 | zoo | 2 | 0.1% |
 | glacier | 4 | 0.1% |
 | car-model | 3 | 0.1% |
 | video-game | 4 | 0.1% |
+| strait | 1 | 0.1% |
 
 ## Fallback packs
 
@@ -71,17 +71,38 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| zoo | 2 | 0 |
-| amusement-park | 2 | 0 |
-| historical-country | 76 | 0 |
-| exoplanet | 2 | 0 |
-| mineral | 6 | 6 |
-| discipline | 3 | 0 |
-| unit-of-time | 1 | 0 |
-| amphibian | 1 | 5 |
-| shark | 0 | 2 |
-| bread | 1 | 0 |
+| music-genre | 2 | 0 |
+| band | 5 | 0 |
+| song | 4 | 0 |
+| singer | 10 | 10 |
+| rapper | 4 | 0 |
+| guitarist | 2 | 0 |
+| pianist | 1 | 0 |
+| conductor | 3 | 0 |
+| animated-film | 2 | 0 |
+| tv-series | 5 | 0 |
+| film-director | 10 | 10 |
+| actor | 4 | 4 |
+| comedian | 7 | 0 |
+| literary-genre | 1 | 0 |
+| manga | 7 | 0 |
+| novelist | 17 | 17 |
+| poet | 15 | 15 |
+| playwright | 4 | 0 |
+| sculpture | 1 | 0 |
+| art-museum | 1 | 0 |
+| painter | 10 | 10 |
+| sculptor | 3 | 0 |
+| photographer | 2 | 0 |
+| architect | 5 | 0 |
+| battle | 4 | 1 |
+| dynasty | 4 | 0 |
+| treaty | 1 | 0 |
+| archaeological-site | 6 | 0 |
+| monarch | 3 | 0 |
+| explorer | 2 | 0 |
+| music-festival | 1 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 26,957,533 bytes (25.71 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 26,984,378 bytes (25.73 MiB); budget 60 MiB.

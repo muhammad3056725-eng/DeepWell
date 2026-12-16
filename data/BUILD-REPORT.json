@@ -1,86 +1,211 @@
 {
-  "stoppedAt": 86,
+  "stoppedAt": 160,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)"
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)",
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)"
   ],
   "failed": [
-    "asteroid: prompt time cap reached",
-    "mammal: prompt time cap reached",
-    "bird: prompt time cap reached",
-    "reptile: This operation was aborted",
-    "insect: Wikidata retry limit reached",
-    "dinosaur: This operation was aborted"
+    "film: prompt time cap reached",
+    "writer: prompt time cap reached",
+    "painting: prompt time cap reached"
   ],
-  "built": 11,
+  "built": 32,
   "unchanged": 34,
   "fallback": [
-    "amphibian"
+    "actor"
   ],
   "previousRetained": [],
   "rejected": {
-    "zoo": {
+    "music-genre": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "band": {
+      "invalid": 3,
+      "blocked": 0,
+      "duplicate": 5,
+      "wrongClass": 0
+    },
+    "song": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "music-festival": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "singer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "rapper": {
       "invalid": 1,
       "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "guitarist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "pianist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "conductor": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "animated-film": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "tv-series": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 24,
+      "wrongClass": 0
+    },
+    "film-director": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "actor": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "comedian": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "literary-genre": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "manga": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "novelist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "poet": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "playwright": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "sculpture": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "art-museum": {
+      "invalid": 0,
+      "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "amusement-park": {
+    "painter": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "sculptor": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "photographer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "architect": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "battle": {
+      "invalid": 1,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "dynasty": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "treaty": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "archaeological-site": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "historical-country": {
+    "monarch": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "exoplanet": {
+    "pope": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "mineral": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "discipline": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "unit-of-time": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "amphibian": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "shark": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "dish": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "bread": {
+    "explorer": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
