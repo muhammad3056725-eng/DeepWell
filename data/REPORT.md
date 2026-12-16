@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-16 · Manifest version: 104
-Packs: 358 · Answers: 381,703 · Pack bytes: 27,016,677 (25.77 MiB) / 60 MiB
+Built: 2026-12-16 · Manifest version: 106
+Packs: 358 · Answers: 381,703 · Pack bytes: 27,016,872 (25.77 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -71,7 +71,8 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
+| film | 2 | 4 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 27,016,677 bytes (25.77 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 27,016,872 bytes (25.77 MiB); budget 60 MiB.

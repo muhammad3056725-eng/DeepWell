@@ -1,25 +1,29 @@
 {
-  "stoppedAt": 78,
+  "stoppedAt": 243,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)"
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)",
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)",
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)"
   ],
   "failed": [
-    "tower: prompt time cap reached",
-    "star: prompt time cap reached",
-    "galaxy: prompt time cap reached",
-    "asteroid: prompt time cap reached",
-    "mammal: prompt time cap reached",
-    "bird: This operation was aborted",
-    "reptile: This operation was aborted",
-    "insect: This operation was aborted",
-    "dinosaur: This operation was aborted",
-    "shark: prompt time cap reached"
+    "politician: prompt time cap reached"
   ],
-  "built": 0,
-  "unchanged": 33,
+  "built": 1,
+  "unchanged": 154,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {}
+  "rejected": {
+    "film": {
+      "invalid": 1,
+      "blocked": 0,
+      "duplicate": 1,
+      "wrongClass": 0
+    }
+  }
 }
