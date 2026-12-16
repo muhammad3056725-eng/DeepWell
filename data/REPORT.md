@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-16 · Manifest version: 102
-Packs: 358 · Answers: 381,703 · Pack bytes: 27,017,512 (25.77 MiB) / 60 MiB
+Built: 2026-12-16 · Manifest version: 104
+Packs: 358 · Answers: 381,703 · Pack bytes: 27,016,677 (25.77 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -71,28 +71,8 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| philosopher | 5 | 5 |
-| inventor | 3 | 0 |
-| football-club-world | 4 | 0 |
-| basketball-player | 1 | 0 |
-| chess-player | 34 | 0 |
-| physicist | 1 | 0 |
-| chemist | 3 | 0 |
-| mathematician | 5 | 0 |
-| astronomer | 1 | 0 |
-| computer-scientist | 3 | 0 |
-| economist | 3 | 0 |
-| engineer | 4 | 0 |
-| chef | 1 | 0 |
-| ethnic-group | 1 | 0 |
-| profession | 0 | 2 |
-| video-game | 11 | 0 |
-| card-game | 1 | 1 |
-| website | 1 | 0 |
-| company | 1 | 1 |
-| airline | 2 | 0 |
-| car-manufacturer | 1 | 0 |
+| mountain-range | 145 | 145 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 27,017,512 bytes (25.77 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 27,016,677 bytes (25.77 MiB); budget 60 MiB.
