@@ -1,102 +1,89 @@
 {
-  "stoppedAt": 32,
-  "skipped": [],
-  "failed": [],
-  "built": 15,
-  "unchanged": 17,
+  "stoppedAt": 86,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
+  ],
+  "failed": [
+    "asteroid: prompt time cap reached",
+    "mammal: prompt time cap reached",
+    "bird: prompt time cap reached",
+    "reptile: This operation was aborted",
+    "insect: Wikidata retry limit reached",
+    "dinosaur: This operation was aborted"
+  ],
+  "built": 11,
+  "unchanged": 34,
   "fallback": [
-    "mountain-range"
+    "amphibian"
   ],
   "previousRetained": [],
   "rejected": {
-    "capital": {
-      "invalid": 0,
+    "zoo": {
+      "invalid": 1,
       "blocked": 0,
-      "duplicate": 2,
+      "duplicate": 1,
       "wrongClass": 0
     },
-    "city": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 3,
-      "wrongClass": 0
-    },
-    "volcano": {
+    "amusement-park": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "waterfall": {
-      "invalid": 2,
-      "blocked": 0,
-      "duplicate": 2,
-      "wrongClass": 0
-    },
-    "national-park": {
-      "invalid": 1,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "mountain-range": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 2,
-      "wrongClass": 0
-    },
-    "strait": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 1,
-      "wrongClass": 0
-    },
-    "canyon": {
+    "historical-country": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "world-heritage": {
+    "exoplanet": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "airport": {
+    "mineral": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 3,
+      "duplicate": 0,
       "wrongClass": 0
     },
-    "stadium": {
+    "discipline": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 7,
+      "duplicate": 0,
       "wrongClass": 0
     },
-    "castle": {
+    "unit-of-time": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 3,
+      "duplicate": 0,
       "wrongClass": 0
     },
-    "skyscraper": {
+    "amphibian": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 2,
+      "duplicate": 0,
       "wrongClass": 0
     },
-    "cathedral": {
-      "invalid": 1,
-      "blocked": 0,
-      "duplicate": 41,
-      "wrongClass": 0
-    },
-    "lighthouse": {
+    "shark": {
       "invalid": 0,
       "blocked": 0,
-      "duplicate": 3,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "dish": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "bread": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
       "wrongClass": 0
     }
   }
