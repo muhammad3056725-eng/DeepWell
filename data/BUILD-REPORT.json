@@ -1,211 +1,153 @@
 {
-  "stoppedAt": 160,
+  "stoppedAt": 245,
   "skipped": [
-    "opera (pool too small; previous retained)",
-    "symphony (pool too small; previous retained)",
-    "superhero (pool too small; previous retained)",
-    "novel (pool too small; previous retained)",
-    "poem (pool too small; previous retained)"
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)",
+    "temple (pool too small; previous retained)"
   ],
   "failed": [
-    "film: prompt time cap reached",
-    "writer: prompt time cap reached",
-    "painting: prompt time cap reached"
+    "footballer: prompt time cap reached",
+    "ship-type: prompt time cap reached",
+    "palace: prompt time cap reached",
+    "church: prompt time cap reached"
   ],
-  "built": 32,
-  "unchanged": 34,
+  "built": 22,
+  "unchanged": 54,
   "fallback": [
-    "actor"
+    "basketball-player",
+    "company"
   ],
   "previousRetained": [],
   "rejected": {
-    "music-genre": {
+    "philosopher": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "band": {
-      "invalid": 3,
-      "blocked": 0,
-      "duplicate": 5,
-      "wrongClass": 0
-    },
-    "song": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 2,
-      "wrongClass": 0
-    },
-    "music-festival": {
+    "inventor": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "singer": {
+    "holiday": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "rapper": {
-      "invalid": 1,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "guitarist": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "pianist": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "conductor": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "animated-film": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "tv-series": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 24,
-      "wrongClass": 0
-    },
-    "film-director": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "actor": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "comedian": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "literary-genre": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "manga": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "novelist": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "poet": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "playwright": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "sculpture": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    },
-    "art-museum": {
+    "football-club-world": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "painter": {
+    "basketball-player": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "sculptor": {
+    "chess-player": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "photographer": {
+    "physicist": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "architect": {
+    "chemist": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "battle": {
-      "invalid": 1,
-      "blocked": 0,
-      "duplicate": 2,
-      "wrongClass": 0
-    },
-    "dynasty": {
+    "mathematician": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "treaty": {
+    "astronomer": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "archaeological-site": {
+    "computer-scientist": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "economist": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 1,
       "wrongClass": 0
     },
-    "monarch": {
+    "engineer": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "pope": {
+    "chef": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
       "wrongClass": 0
     },
-    "explorer": {
+    "ethnic-group": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "profession": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "video-game": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 4,
+      "wrongClass": 0
+    },
+    "card-game": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "website": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "company": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "car-manufacturer": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "airline": {
       "invalid": 0,
       "blocked": 0,
       "duplicate": 0,
