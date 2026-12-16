@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-12 · Manifest version: 94
-Packs: 358 · Answers: 376,529 · Pack bytes: 26,582,724 (25.35 MiB) / 60 MiB
+Built: 2026-12-16 · Manifest version: 96
+Packs: 358 · Answers: 381,457 · Pack bytes: 26,951,985 (25.70 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -13,7 +13,7 @@ Packs: 358 · Answers: 376,529 · Pack bytes: 26,582,724 (25.35 MiB) / 60 MiB
 | Film & TV | 13 | 28726 | 980 |
 | Food | 14 | 6763 | 162 |
 | Games | 6 | 7879 | 815.5 |
-| Geography | 47 | 79869 | 1001 |
+| Geography | 47 | 84797 | 1001 |
 | History | 18 | 26678 | 958 |
 | Language | 10 | 5668 | 251.5 |
 | Literature | 12 | 26274 | 972 |
@@ -49,7 +49,6 @@ Packs: 358 · Answers: 376,529 · Pack bytes: 26,582,724 (25.35 MiB) / 60 MiB
 | tv-series | 24 | 0.6% |
 | song | 2 | 0.2% |
 | band | 8 | 0.2% |
-| mountain-range | 9 | 0.1% |
 | mythological-character | 1 | 0.1% |
 | waterfall | 4 | 0.1% |
 | battle | 3 | 0.1% |
@@ -62,6 +61,7 @@ Packs: 358 · Answers: 376,529 · Pack bytes: 26,582,724 (25.35 MiB) / 60 MiB
 | zoo | 2 | 0.1% |
 | glacier | 4 | 0.1% |
 | car-model | 3 | 0.1% |
+| video-game | 4 | 0.1% |
 
 ## Fallback packs
 
@@ -71,7 +71,22 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
+| capital | 1 | 0 |
+| city | 12 | 15 |
+| volcano | 12 | 0 |
+| waterfall | 6 | 0 |
+| national-park | 1 | 0 |
+| mountain-range | 10 | 12 |
+| strait | 3 | 1 |
+| canyon | 2 | 0 |
+| world-heritage | 3 | 0 |
+| airport | 3 | 6 |
+| stadium | 2 | 9 |
+| castle | 4902 | 0 |
+| skyscraper | 2 | 0 |
+| cathedral | 3 | 1 |
+| lighthouse | 2 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 26,582,724 bytes (25.35 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 26,951,985 bytes (25.70 MiB); budget 60 MiB.
