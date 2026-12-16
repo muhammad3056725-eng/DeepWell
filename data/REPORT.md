@@ -71,7 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| mountain-range | 145 | 145 |
 
 ## Repository size check
 

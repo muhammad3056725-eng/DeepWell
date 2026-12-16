@@ -1,19 +1,25 @@
 {
-  "stoppedAt": 32,
-  "skipped": [],
-  "failed": [],
-  "built": 1,
-  "unchanged": 31,
-  "fallback": [
-    "mountain-range"
+  "stoppedAt": 78,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
   ],
+  "failed": [
+    "tower: prompt time cap reached",
+    "star: prompt time cap reached",
+    "galaxy: prompt time cap reached",
+    "asteroid: prompt time cap reached",
+    "mammal: prompt time cap reached",
+    "bird: This operation was aborted",
+    "reptile: This operation was aborted",
+    "insect: This operation was aborted",
+    "dinosaur: This operation was aborted",
+    "shark: prompt time cap reached"
+  ],
+  "built": 0,
+  "unchanged": 33,
+  "fallback": [],
   "previousRetained": [],
-  "rejected": {
-    "mountain-range": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 0,
-      "wrongClass": 0
-    }
-  }
+  "rejected": {}
 }
