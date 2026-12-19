@@ -1,34 +1,111 @@
 {
-  "stoppedAt": 272,
-  "skipped": [
-    "saint (pool too small; previous retained)",
-    "infectious-disease (pool too small; previous retained)",
-    "video-game-console (pool too small; previous retained)",
-    "pokemon (pool too small; previous retained)",
-    "temple (pool too small; previous retained)",
-    "church (pool too small; previous retained)",
-    "forest (pool too small; previous retained)",
-    "canal (pool too small; previous retained)",
-    "town-square (pool too small; previous retained)",
-    "musician (pool too small; previous retained)",
-    "tv-presenter (pool too small; previous retained)",
-    "film-producer (pool too small; previous retained)",
-    "sitcom (pool too small; previous retained)",
-    "musical (pool too small; previous retained)",
-    "animated-character (pool too small; previous retained)",
-    "video-game-character (pool too small; previous retained)",
-    "swimmer (pool too small; previous retained)",
-    "cyclist (pool too small; previous retained)",
-    "baseball-player (pool too small; previous retained)",
-    "american-football-player (pool too small; previous retained)",
-    "ice-hockey-player (pool too small; previous retained)",
-    "racing-driver (pool too small; previous retained)",
-    "athlete (pool too small; previous retained)"
+  "stoppedAt": 34,
+  "skipped": [],
+  "failed": [
+    "dam: prompt time cap reached"
   ],
-  "failed": [],
-  "built": 0,
-  "unchanged": 109,
-  "fallback": [],
+  "built": 16,
+  "unchanged": 17,
+  "fallback": [
+    "tower"
+  ],
   "previousRetained": [],
-  "rejected": {}
+  "rejected": {
+    "country": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "capital": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "city": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 3,
+      "wrongClass": 0
+    },
+    "volcano": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 1,
+      "wrongClass": 0
+    },
+    "waterfall": {
+      "invalid": 2,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "mountain-range": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "strait": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 1,
+      "wrongClass": 0
+    },
+    "canyon": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "world-heritage": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "airport": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 3,
+      "wrongClass": 0
+    },
+    "stadium": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 7,
+      "wrongClass": 0
+    },
+    "skyscraper": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 2,
+      "wrongClass": 0
+    },
+    "cathedral": {
+      "invalid": 1,
+      "blocked": 0,
+      "duplicate": 41,
+      "wrongClass": 0
+    },
+    "lighthouse": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 3,
+      "wrongClass": 0
+    },
+    "tower": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    },
+    "university": {
+      "invalid": 0,
+      "blocked": 0,
+      "duplicate": 0,
+      "wrongClass": 0
+    }
+  }
 }
