@@ -71,42 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| zoo | 1 | 0 |
-| historical-country | 2 | 0 |
-| country-south-america | 1 | 0 |
-| asteroid | 9 | 9 |
-| mineral | 3 | 3 |
-| discipline | 1 | 0 |
-| mammal | 4 | 4 |
-| bird | 76 | 0 |
-| amphibian | 2 | 5 |
-| shark | 0 | 2 |
-| dish | 1 | 0 |
-| band | 5 | 0 |
-| album | 8 | 0 |
-| singer | 4 | 4 |
-| rapper | 1 | 0 |
-| composer | 7 | 7 |
-| guitarist | 1 | 0 |
-| conductor | 2 | 0 |
-| film | 15 | 47 |
-| film-director | 3 | 3 |
-| actor | 13 | 13 |
-| comedian | 4 | 0 |
-| writer | 22 | 22 |
-| novelist | 5 | 5 |
-| poet | 10 | 10 |
-| playwright | 1 | 0 |
-| art-museum | 1 | 0 |
-| painter | 4 | 4 |
-| sculptor | 3 | 0 |
-| photographer | 2 | 0 |
-| architect | 4 | 0 |
-| battle | 3 | 1 |
-| archaeological-site | 3 | 0 |
-| monarch | 1 | 0 |
-| politician | 982 | 982 |
-| food | 78 | 79 |
 
 ## Repository size check
 
