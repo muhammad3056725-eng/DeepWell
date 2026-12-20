@@ -1,9 +1,19 @@
 {
-  "stoppedAt": 30,
-  "skipped": [],
-  "failed": [],
+  "stoppedAt": 118,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)",
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)"
+  ],
+  "failed": [
+    "reptile: This operation was aborted",
+    "insect: This operation was aborted",
+    "dinosaur: This operation was aborted"
+  ],
   "built": 0,
-  "unchanged": 30,
+  "unchanged": 80,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
