@@ -1,17 +1,17 @@
 {
-  "stoppedAt": 25,
+  "stoppedAt": 60,
   "skipped": [],
   "failed": [
-    "island: prompt time cap reached",
-    "river: prompt time cap reached",
-    "mountain: prompt time cap reached",
-    "lake: prompt time cap reached",
-    "waterfall: prompt time cap reached",
-    "mountain-range: prompt time cap reached",
-    "museum: prompt time cap reached"
+    "bridge: prompt time cap reached",
+    "castle: prompt time cap reached",
+    "mosque: prompt time cap reached",
+    "tower: prompt time cap reached",
+    "railway-station: prompt time cap reached",
+    "star: prompt time cap reached",
+    "asteroid: prompt time cap reached"
   ],
   "built": 0,
-  "unchanged": 18,
+  "unchanged": 28,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
