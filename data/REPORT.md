@@ -1,6 +1,6 @@
 # DEEPWELL data report
 
-Built: 2026-12-21 · Manifest version: 114
+Built: 2026-12-22 · Manifest version: 116
 Packs: 358 · Answers: 381,995 · Pack bytes: 27,171,958 (25.91 MiB) / 60 MiB
 
 ## Category coverage
@@ -47,7 +47,6 @@ Packs: 358 · Answers: 381,995 · Pack bytes: 27,171,958 (25.91 MiB) / 60 MiB
 | capital | 2 | 0.9% |
 | album | 48 | 0.8% |
 | tv-series | 24 | 0.6% |
-| film | 32 | 0.5% |
 | song | 2 | 0.2% |
 | band | 8 | 0.2% |
 | mythological-character | 1 | 0.1% |
@@ -62,6 +61,7 @@ Packs: 358 · Answers: 381,995 · Pack bytes: 27,171,958 (25.91 MiB) / 60 MiB
 | glacier | 4 | 0.1% |
 | car-model | 3 | 0.1% |
 | video-game | 4 | 0.1% |
+| strait | 1 | 0.1% |
 
 ## Fallback packs
 
@@ -71,6 +71,8 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
+| bird | 51 | 0 |
+| film | 0 | 1 |
 
 ## Repository size check
 
