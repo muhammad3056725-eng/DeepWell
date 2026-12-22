@@ -1,33 +1,18 @@
 {
-  "stoppedAt": 18,
+  "stoppedAt": 25,
   "skipped": [],
   "failed": [
-    "city: prompt time cap reached",
     "island: prompt time cap reached",
     "river: prompt time cap reached",
     "mountain: prompt time cap reached",
     "lake: prompt time cap reached",
-    "volcano: prompt time cap reached",
-    "desert: prompt time cap reached",
-    "sea: prompt time cap reached",
     "waterfall: prompt time cap reached",
-    "national-park: prompt time cap reached",
     "mountain-range: prompt time cap reached",
-    "peninsula: prompt time cap reached",
-    "strait: prompt time cap reached",
-    "bay: prompt time cap reached",
-    "glacier: prompt time cap reached"
+    "museum: prompt time cap reached"
   ],
-  "built": 1,
-  "unchanged": 2,
+  "built": 0,
+  "unchanged": 18,
   "fallback": [],
   "previousRetained": [],
-  "rejected": {
-    "capital": {
-      "invalid": 0,
-      "blocked": 0,
-      "duplicate": 2,
-      "wrongClass": 0
-    }
-  }
+  "rejected": {}
 }

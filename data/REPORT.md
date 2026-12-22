@@ -71,7 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| capital | 1 | 0 |
 
 ## Repository size check
 
