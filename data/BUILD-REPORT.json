@@ -1,9 +1,18 @@
 {
-  "stoppedAt": 32,
-  "skipped": [],
-  "failed": [],
+  "stoppedAt": 97,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
+  ],
+  "failed": [
+    "mammal: Wikidata retry limit reached",
+    "reptile: This operation was aborted",
+    "insect: This operation was aborted",
+    "dinosaur: This operation was aborted"
+  ],
   "built": 0,
-  "unchanged": 32,
+  "unchanged": 58,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
