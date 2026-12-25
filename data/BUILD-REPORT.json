@@ -1,18 +1,20 @@
 {
-  "stoppedAt": 97,
+  "stoppedAt": 182,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)"
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)",
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)"
   ],
   "failed": [
-    "mammal: Wikidata retry limit reached",
-    "reptile: This operation was aborted",
-    "insect: This operation was aborted",
-    "dinosaur: This operation was aborted"
+    "film: prompt time cap reached",
+    "actor: prompt time cap reached",
+    "politician: prompt time cap reached",
+    "footballer: prompt time cap reached"
   ],
   "built": 0,
-  "unchanged": 58,
+  "unchanged": 76,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
