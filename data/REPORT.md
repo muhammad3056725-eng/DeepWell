@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-22 · Manifest version: 118
-Packs: 358 · Answers: 382,022 · Pack bytes: 27,173,637 (25.91 MiB) / 60 MiB
+Built: 2026-12-27 · Manifest version: 120
+Packs: 358 · Answers: 382,059 · Pack bytes: 27,181,961 (25.92 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -13,7 +13,7 @@ Packs: 358 · Answers: 382,022 · Pack bytes: 27,173,637 (25.91 MiB) / 60 MiB
 | Film & TV | 13 | 28773 | 980 |
 | Food | 14 | 6765 | 162.5 |
 | Games | 6 | 7890 | 815.5 |
-| Geography | 47 | 85108 | 1001 |
+| Geography | 47 | 85145 | 1001 |
 | History | 18 | 26708 | 958 |
 | Language | 10 | 5669 | 251.5 |
 | Literature | 12 | 26287 | 972.5 |
@@ -42,8 +42,8 @@ Packs: 358 · Answers: 382,022 · Pack bytes: 27,173,637 (25.91 MiB) / 60 MiB
 
 | Prompt | Rejected | Rate |
 |---|---:|---:|
+| cathedral | 43 | 1.2% |
 | programming-language | 13 | 1.2% |
-| cathedral | 42 | 1.2% |
 | capital | 2 | 0.9% |
 | album | 48 | 0.8% |
 | tv-series | 24 | 0.6% |
@@ -71,7 +71,19 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
+| capital | 1 | 0 |
+| city | 21 | 24 |
+| volcano | 24 | 0 |
+| waterfall | 3 | 0 |
+| mountain-range | 5 | 7 |
+| glacier | 6 | 1 |
+| canyon | 1 | 0 |
+| world-heritage | 1 | 0 |
+| airport | 1 | 4 |
+| stadium | 3 | 10 |
+| skyscraper | 1 | 0 |
+| cathedral | 8 | 1 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 27,173,637 bytes (25.91 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 27,181,961 bytes (25.92 MiB); budget 60 MiB.
