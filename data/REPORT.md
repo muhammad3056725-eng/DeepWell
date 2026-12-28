@@ -71,8 +71,6 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| bird | 70 | 0 |
-| film | 0 | 1 |
 
 ## Repository size check
 
