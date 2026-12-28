@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2026-12-28 · Manifest version: 128
-Packs: 358 · Answers: 382,485 · Pack bytes: 27,371,099 (26.10 MiB) / 60 MiB
+Built: 2026-12-28 · Manifest version: 130
+Packs: 358 · Answers: 382,528 · Pack bytes: 27,374,371 (26.11 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -10,7 +10,7 @@ Packs: 358 · Answers: 382,485 · Pack bytes: 27,371,099 (26.10 MiB) / 60 MiB
 | Art | 10 | 17667 | 988 |
 | Body | 5 | 1770 | 313 |
 | Brands | 7 | 11799 | 979 |
-| Film & TV | 13 | 28795 | 980 |
+| Film & TV | 13 | 28816 | 980 |
 | Food | 14 | 6766 | 162.5 |
 | Games | 6 | 7897 | 816 |
 | Geography | 47 | 85165 | 1001 |
@@ -20,7 +20,7 @@ Packs: 358 · Answers: 382,485 · Pack bytes: 27,371,099 (26.10 MiB) / 60 MiB
 | Music | 15 | 42305 | 2570 |
 | Mythology | 5 | 2945 | 597 |
 | Nature | 10 | 18969 | 665.5 |
-| People | 22 | 36547 | 1035 |
+| People | 22 | 36569 | 1035 |
 | Science | 10 | 7816 | 190.5 |
 | Space | 14 | 8789 | 306.5 |
 | Sports | 11 | 27328 | 1772 |
@@ -71,7 +71,9 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
+| journalist | 22 | 0 |
+| screenwriter | 21 | 0 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 27,371,099 bytes (26.10 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 27,374,371 bytes (26.11 MiB); budget 60 MiB.
