@@ -1,30 +1,13 @@
 {
-  "stoppedAt": null,
-  "skipped": [
-    "canal (pool too small; previous retained)",
-    "town-square (pool too small; previous retained)",
-    "musician (pool too small; previous retained)",
-    "tv-presenter (pool too small; previous retained)",
-    "film-producer (pool too small; previous retained)",
-    "sitcom (pool too small; previous retained)",
-    "musical (pool too small; previous retained)",
-    "animated-character (pool too small; previous retained)",
-    "video-game-character (pool too small; previous retained)",
-    "swimmer (pool too small; previous retained)",
-    "cyclist (pool too small; previous retained)",
-    "baseball-player (pool too small; previous retained)",
-    "american-football-player (pool too small; previous retained)",
-    "ice-hockey-player (pool too small; previous retained)",
-    "racing-driver (pool too small; previous retained)",
-    "athlete (pool too small; previous retained)",
-    "social-network (pool too small; previous retained)",
-    "smartphone (pool too small; previous retained)",
-    "fish (pool too small; previous retained)",
-    "spider (pool too small; previous retained)"
+  "stoppedAt": 27,
+  "skipped": [],
+  "failed": [
+    "city: prompt time cap reached",
+    "mountain: prompt time cap reached",
+    "mountain-range: prompt time cap reached"
   ],
-  "failed": [],
   "built": 0,
-  "unchanged": 8,
+  "unchanged": 24,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
