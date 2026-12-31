@@ -1,11 +1,22 @@
 {
-  "stoppedAt": 32,
-  "skipped": [],
+  "stoppedAt": 133,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)",
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)",
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)"
+  ],
   "failed": [
-    "peninsula: prompt time cap reached"
+    "reptile: This operation was aborted",
+    "insect: This operation was aborted",
+    "dinosaur: This operation was aborted"
   ],
   "built": 0,
-  "unchanged": 31,
+  "unchanged": 90,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
