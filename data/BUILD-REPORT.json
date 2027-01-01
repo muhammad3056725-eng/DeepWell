@@ -1,19 +1,19 @@
 {
-  "stoppedAt": 77,
+  "stoppedAt": 243,
   "skipped": [
-    "elementary-particle (pool too small; previous retained)",
-    "vitamin (pool too small; previous retained)",
-    "flowering-plant (pool too small; previous retained)"
+    "opera (pool too small; previous retained)",
+    "symphony (pool too small; previous retained)",
+    "superhero (pool too small; previous retained)",
+    "novel (pool too small; previous retained)",
+    "poem (pool too small; previous retained)",
+    "saint (pool too small; previous retained)",
+    "infectious-disease (pool too small; previous retained)",
+    "video-game-console (pool too small; previous retained)",
+    "pokemon (pool too small; previous retained)"
   ],
-  "failed": [
-    "dam: prompt time cap reached",
-    "tower: prompt time cap reached",
-    "reptile: This operation was aborted",
-    "insect: This operation was aborted",
-    "dinosaur: This operation was aborted"
-  ],
+  "failed": [],
   "built": 0,
-  "unchanged": 42,
+  "unchanged": 157,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
