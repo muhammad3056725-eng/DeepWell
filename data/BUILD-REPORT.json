@@ -1,13 +1,19 @@
 {
-  "stoppedAt": 27,
-  "skipped": [],
+  "stoppedAt": 77,
+  "skipped": [
+    "elementary-particle (pool too small; previous retained)",
+    "vitamin (pool too small; previous retained)",
+    "flowering-plant (pool too small; previous retained)"
+  ],
   "failed": [
-    "city: prompt time cap reached",
-    "island: prompt time cap reached",
-    "lake: prompt time cap reached"
+    "dam: prompt time cap reached",
+    "tower: prompt time cap reached",
+    "reptile: This operation was aborted",
+    "insect: This operation was aborted",
+    "dinosaur: This operation was aborted"
   ],
   "built": 0,
-  "unchanged": 24,
+  "unchanged": 42,
   "fallback": [],
   "previousRetained": [],
   "rejected": {}
