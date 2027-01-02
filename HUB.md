@@ -103,3 +103,10 @@ GitHub App (it lacks the Workflows permission), so each game's
 workflow file is pasted into its repo by the owner. If Deepwell
 gets a dataset-build workflow, expect the owner to paste the file
 in the same way.
+
+## Update (Jan 2, 2027): studio site
+
+The root `index.html` is now the deepwell studio home. The game menu moved
+to `games/index.html` (`GAME_URLS` lives there). `web/` is the website
+sales page, `account/` is sign-in (Firebase; rules in `firestore.rules`),
+and `fx.js` draws the 3D background.

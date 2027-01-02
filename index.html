@@ -1,160 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>deepwell.games — Choose Your Game</title>
-<meta name="description" content="Five free browser games on one domain: APOGEE, the rare-answer trivia space flight; NEXUS RELAY, the sleek mystery-guest guessing game; HYPE RIOT, the 90-second game show; and LUMEN VAULT, the tactile puzzle-adventure. Pick one and play — no downloads, no sign-up.">
-<meta property="og:title" content="deepwell.games — Choose Your Game">
-<meta property="og:description" content="APOGEE: the rarer your answer, the higher you fly. NEXUS RELAY: who's the mystery guest? HYPE RIOT: 90 seconds, 3 mini-rounds, one electrified crowd. LUMEN VAULT: solve the locks, pour the light. All free, all in your browser.">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>deepwell — websites and games</title>
+<meta name="description" content="deepwell is home to Moonforge Web, websites for small businesses, and Moonforge Games, free browser games.">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#07131f;color:#eef6fb;font:16px/1.6 system-ui,sans-serif;display:grid;place-items:center;padding:32px 20px}
+main{width:100%;max-width:880px;text-align:center}h1{font-size:clamp(44px,10vw,84px);margin:0;line-height:1}p{color:#9fb6c8}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:40px;text-align:left}
+a{display:block;text-decoration:none;color:inherit;background:#0f2233;border:1px solid #1d3a52;border-radius:16px;padding:32px}
+a:hover,a:focus-visible{border-color:#5ee0d0}h2{margin:0}b{color:#5ee0d0}footer{margin-top:40px;color:#9fb6c8;font-size:14px}
 
-<header class="site-head">
-  <p class="domain">deepwell<span class="domain-tld">.games</span></p>
-  <h1>CHOOSE YOUR GAME</h1>
-  <p class="tagline">Five games live on this domain — a flight to the stars, a signal to decode, a 90-second riot, a vault full of light, and an open-world street racer.</p>
-</header>
-
-<main class="picker">
-
-  <!-- APOGEE (Deepwell) — the rare-answer trivia SPACE flight. Lives
-       in its OWN repository and is served from this repo's Pages at
-       its own path; this hub only links to it. The link target is
-       configured in the GAME_URLS script at the bottom. -->
-  <article class="card card-deepwell">
-    <div class="stars" aria-hidden="true">
-      <span class="star s1"></span><span class="star s2"></span>
-      <span class="star s3"></span><span class="star s4"></span>
-      <span class="star s5"></span><span class="star s6"></span>
-    </div>
-    <p class="card-kicker">🚀 THE RARE-ANSWER TRIVIA ASCENT</p>
-    <h2 class="card-title deepwell-title">APOGEE</h2>
-    <p class="card-blurb">
-      A trivia game where the obvious answer stays near the ground. Name what
-      everyone else would miss — the rarer your answer, the higher you fly.
-    </p>
-    <ul class="card-facts">
-      <li>Trivia · rare answers fly higher</li>
-      <li>100% free · no downloads</li>
-    </ul>
-    <a class="cta cta-deepwell" id="link-deepwell" href="deepwell/">BLAST OFF ▴</a>
-  </article>
-
-  <!-- NEXUS RELAY — signal triangulation. Lives in its OWN repository
-       (this one) and is served from its own GitHub Pages URL; this hub
-       only links to it. Target configured in GAME_URLS below. -->
-  <article class="card card-nexus">
-    <div class="signal-rings" aria-hidden="true"></div>
-    <p class="card-kicker">📡 WHO'S THE MYSTERY GUEST?</p>
-    <h2 class="card-title nexus-title">NEXUS&nbsp;RELAY</h2>
-    <p class="card-blurb">
-      Who's the Mystery Guest? A famous name is hiding in the signal — you
-      get 10 guesses, a free starting clue, and warmer/colder hints after
-      every try. Hints never cost you anything, so just keep guessing.
-    </p>
-    <ul class="card-facts">
-      <li>Guessing game · sleek signal console</li>
-      <li>Daily broadcast · endless · hardcore</li>
-    </ul>
-    <a class="cta cta-nexus" id="link-nexus" href="https://muhammad3056725-eng.github.io/Nexus-Relay/">START GUESSING ▶</a>
-  </article>
-
-  <!-- HYPE RIOT — the 90-second game show. Lives in its OWN
-       repository (Hype-Riot) and is served from its own GitHub Pages
-       URL; this hub only links to it. Target configured in
-       GAME_URLS below. -->
-  <article class="card card-hype">
-    <div class="stage-beams" aria-hidden="true"></div>
-    <p class="card-kicker">⚡ THE 90-SECOND GAME SHOW</p>
-    <h2 class="card-title hype-title">HYPE&nbsp;RIOT</h2>
-    <p class="card-blurb">
-      Electrify a 64-character crowd across 3 mini-rounds in 90
-      seconds — rapid-fire Top 5 brainstorms, Fact or Cap?!, and a
-      one-line pitch finale. Fast fingers, faster brain.
-    </p>
-    <ul class="card-facts">
-      <li>Arcade trivia · bold modern game-show art</li>
-      <li>Daily Riot · Quick Arcade · Brainstorm Blitz</li>
-    </ul>
-    <a class="cta cta-hype" id="link-hype" href="https://muhammad3056725-eng.github.io/Hype-Riot/">START THE RIOT ▶</a>
-  </article>
-
-  <!-- LUMEN VAULT — the tactile puzzle-adventure. Lives in its OWN
-       repository (Lumen-Vault) and is served from its own GitHub
-       Pages URL (note: the served path is /Lumen-vault/); this hub
-       only links to it. Target configured in GAME_URLS below. Its
-       identity is Kinetic Obsidian & Liquid Brass. -->
-  <article class="card card-lumen">
-    <p class="card-kicker">🔆 THE TACTILE PUZZLE VAULT</p>
-    <h2 class="card-title lumen-title">LUMEN&nbsp;VAULT</h2>
-    <p class="card-blurb">
-      A calm puzzle-adventure in obsidian and liquid brass. Solve
-      Venn locks, chrono gears, resonance forges and deduction
-      astrolabes to pour light through a constellation — and collect
-      a Wonder Artifact Card from every chamber.
-    </p>
-    <ul class="card-facts">
-      <li>Puzzle-adventure · trivia-logic + brainstorming</li>
-      <li>No timers · no fail screens · Daily Grand Vault</li>
-    </ul>
-    <a class="cta cta-lumen" id="link-lumen" href="https://muhammad3056725-eng.github.io/Lumen-vault/">ENTER THE VAULT ▶</a>
-  </article>
-
-  <!-- PROJECT APEX — open-world 3D street racing. Lives in its OWN
-       repository (game) and is served from its own GitHub Pages URL;
-       this hub only links to it. Target configured in GAME_URLS. -->
-  <article class="card card-apex">
-    <p class="card-kicker">🏎️ OPEN-WORLD STREET RACING</p>
-    <h2 class="card-title apex-title">PROJECT&nbsp;APEX</h2>
-    <p class="card-blurb">
-      Race Apex City across five connected regions — AI rivals, police
-      pursuits, dynamic weather, a garage to build your car, and
-      progression that saves in your browser.
-    </p>
-    <ul class="card-facts">
-      <li>3D racing · free roam + races</li>
-      <li>Keyboard + touch controls</li>
-    </ul>
-    <a class="cta cta-apex" id="link-apex" href="https://muhammad3056725-eng.github.io/game/">START ENGINE ▶</a>
-  </article>
-
-</main>
-
-<script>
-  /* ================================================================
-     GAME LINK CONFIG — the only lines that ever need editing here.
-     Each game stays in its OWN repository and is served from its own
-     URL; this hub links to those served URLs and loads nothing local.
-       Deepwell   — this repo's Pages, at its own path /deepwell/ (one tap).
-       Nexus Relay — its own repo's GitHub Pages URL. If the subdomain is
-                     set up instead, change the value to
-                     "https://nexus.deepwell.games/".
-       Hype Riot  — its own repo's GitHub Pages URL (/Hype-Riot/).
-       Lumen Vault — its own repo's GitHub Pages URL. The served path
-                     is /Lumen-vault/ (lowercase "vault") — keep the
-                     casing exactly as written here.
-     The anchors above carry the same URLs as static fallbacks, so the
-     page works even with JavaScript disabled.
-     ================================================================ */
-  const GAME_URLS = {
-    deepwell: "deepwell/",
-    nexusRelay: "https://muhammad3056725-eng.github.io/Nexus-Relay/",
-    hypeRiot: "https://muhammad3056725-eng.github.io/Hype-Riot/",
-    lumenVault: "https://muhammad3056725-eng.github.io/Lumen-vault/",
-    apex: "https://muhammad3056725-eng.github.io/game/"
-  };
-  document.getElementById("link-deepwell").href = GAME_URLS.deepwell;
-  document.getElementById("link-nexus").href = GAME_URLS.nexusRelay;
-  document.getElementById("link-hype").href = GAME_URLS.hypeRiot;
-  document.getElementById("link-lumen").href = GAME_URLS.lumenVault;
-  document.getElementById("link-apex").href = GAME_URLS.apex;
-</script>
-
-<footer class="site-foot">
-  <p>All five games are free, run entirely in your browser, and need no downloads or sign-up.</p>
-</footer>
-
-</body>
-</html>
+html{background:#030a12}body{background:transparent;place-items:center start;padding-left:max(20px,7vw)}
+main{max-width:620px;text-align:left}
+h1{font-size:clamp(56px,10vw,112px);letter-spacing:-.04em;background:linear-gradient(100deg,#fff 35%,#5ee0d0 70%,#ffb35c);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.two{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+a{background:radial-gradient(240px at var(--mx,50%) var(--my,0%),#5ee0d033,transparent 70%),#0b1c2bb8;backdrop-filter:blur(10px);padding:24px;transition:transform .15s,border-color .2s}
+@media (max-aspect-ratio:1/1){body{place-items:end center;padding:38vh 20px 24px}}
+</style></head><body><main>
+<p><a href="account/" style="display:inline;padding:8px 16px;border-radius:99px">Sign in</a></p><h1>deepwell</h1><p>One studio, two crafts.</p>
+<div class="two">
+<a data-tilt href="web/"><h2>Moonforge Web</h2><p>Websites for cafés and small businesses: menu, map and contact buttons.</p><b>See designs and pricing →</b></a>
+<a data-tilt href="games/"><h2>Moonforge Games</h2><p>Free games that run in your browser, with no downloads or sign-up.</p><b>Play now →</b></a>
+</div>
+<footer>deepwell.games</footer>
+</main><script src="fx.js"></script></body></html>

@@ -1,0 +1,24 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // the owner: this exact email, verified (signing in with Google verifies it)
+    function isOwner() {
+      return request.auth != null
+        && request.auth.token.email == "muhammad3056725@gmail.com"
+        && request.auth.token.email_verified == true;
+    }
+    match /enquiries/{id} {
+      allow read: if isOwner();
+      allow delete: if isOwner();
+      allow update: if isOwner()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(["status"]);
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == "received"
+        && request.resource.data.keys().hasOnly(["uid","biz","city","who","need","status","created"])
+        && request.resource.data.biz is string && request.resource.data.biz.size() < 200
+        && request.resource.data.need is string && request.resource.data.need.size() < 2000;
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+  }
+}

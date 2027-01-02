@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Your account — deepwell</title>
+<style>
+*{box-sizing:border-box}html{background:#030a12}body{margin:0;color:#eef6fb;font:16px/1.6 system-ui,sans-serif;padding:24px 20px}
+main{max-width:420px;margin:32px auto}a{color:#5ee0d0}section,li{background:#0b1c2bd9;border:1px solid #1d3a52;border-radius:14px;padding:22px;backdrop-filter:blur(8px)}
+form{display:grid;gap:12px}input,button{width:100%;border-radius:8px;padding:11px;font:inherit}input{background:#0f2233;color:inherit;border:1px solid #2b5070;display:block}
+button{background:#5ee0d0;color:#04211e;border:0;font-weight:600;cursor:pointer}button.alt{background:transparent;color:#5ee0d0;border:1px solid #2b5070;margin-top:10px}
+button:disabled{opacity:.45;cursor:default}select{background:#0f2233;color:inherit;border:1px solid #2b5070;border-radius:8px;padding:8px;font:inherit;margin-right:8px}li button{width:auto;padding:8px 14px}li p{white-space:pre-wrap;margin:6px 0 12px}ul{list-style:none;padding:0;display:grid;gap:10px}.note{color:#9fb6c8;font-size:14px}[hidden]{display:none!important}
+</style></head><body><main>
+<p><a href="../">← deepwell home</a></p>
+<h1>Your account</h1>
+<section id="out">
+<form id="form">
+<label>Email<input id="email" type="email" autocomplete="email" required></label>
+<label>Password<input id="pass" type="password" autocomplete="current-password" minlength="8" required></label>
+<button value="in">Sign in</button><button value="up" class="alt">Create account</button>
+</form>
+<button class="alt" id="google">Continue with Google</button>
+<button class="alt" id="reset">Forgot password</button>
+<p class="note">We use your email to sign you in, and keep the enquiries you send so you can see them here. To have them deleted, email muhammad3056725@gmail.com.</p>
+</section>
+<section id="in" hidden>
+<p>Signed in as <strong id="who"></strong></p>
+<h2 id="heading">Your website enquiries</h2><ul id="list"></ul>
+<p><a href="../web/#order">Send a new enquiry</a></p>
+<button class="alt" id="signout">Sign out</button>
+</section>
+<p class="note" id="msg" role="status"></p>
+</main>
+<script src="../fx.js"></script>
+<script type="module">
+import { ready, fb } from "../auth.js";
+const $ = id => document.getElementById(id), say = t => $("msg").textContent = t;
+const friendly = e => ({"auth/invalid-credential":"Wrong email or password.","auth/email-already-in-use":"That email already has an account.",
+  "auth/weak-password":"Use a longer password.","auth/popup-closed-by-user":"Sign-in was closed."}[e.code] || "Something went wrong. Please try again.");
+if (!ready) {
+  document.querySelectorAll("#out button, #out input").forEach(el => el.disabled = true);
+  say("Accounts are opening soon. You can still send an enquiry without one.");
+} else {
+  const { auth, db, A, D } = await fb();
+  const run = p => p.then(() => say("")).catch(e => say(friendly(e)));
+  $("form").addEventListener("submit", ev => { ev.preventDefault();
+    const fn = ev.submitter?.value === "up" ? A.createUserWithEmailAndPassword : A.signInWithEmailAndPassword;
+    run(fn(auth, $("email").value, $("pass").value)); });
+  $("google").onclick = () => run(A.signInWithPopup(auth, new A.GoogleAuthProvider()));
+  $("reset").onclick = () => $("email").value ? A.sendPasswordResetEmail(auth, $("email").value)
+    .then(() => say("If that account exists, a reset email is on its way.")).catch(e => say(friendly(e))) : say("Type your email first.");
+  $("signout").onclick = () => run(A.signOut(auth));
+  A.onAuthStateChanged(auth, async user => {
+    $("out").hidden = !!user; $("in").hidden = !user; $("list").replaceChildren();
+    if (!user) return;
+    $("who").textContent = user.email;
+    // this only decides what to show; firestore.rules is what actually protects the data
+    const owner = user.email === "muhammad3056725@gmail.com" && user.emailVerified;
+    $("heading").textContent = owner ? "Owner view: all enquiries" : "Your website enquiries";
+    try {
+      const all = D.collection(db, "enquiries");
+      const snap = await D.getDocs(owner ? all : D.query(all, D.where("uid", "==", user.uid)));
+      const add = t => { const li = document.createElement("li"); li.textContent = t; $("list").append(li); };
+      const manage = doc => {
+        const x = doc.data(), li = document.createElement("li");
+        const el = (tag, text) => { const n = document.createElement(tag); n.textContent = text; li.append(n); return n; };
+        el("strong", `${x.biz}, ${x.city}`);
+        el("p", `${x.who}\n${x.need}`);   // textContent, so visitor text can never run as code
+        const pick = el("select", ""); pick.setAttribute("aria-label", "Status");
+        ["received","contacted","in progress","done"].forEach(s => pick.add(new Option(s, s, false, s === x.status)));
+        pick.onchange = () => D.updateDoc(doc.ref, { status: pick.value }).then(() => say("Saved.")).catch(() => say("Couldn't save."));
+        const del = el("button", "Delete"); del.className = "alt";
+        del.onclick = () => confirm("Delete this enquiry?") && D.deleteDoc(doc.ref).then(() => li.remove()).catch(() => say("Couldn't delete."));
+        $("list").append(li);
+      };
+      snap.forEach(doc => { if (owner) return manage(doc); const x = doc.data(); add(`${x.biz}, ${x.city} · ${x.status}`); });
+      if (snap.empty) add("No enquiries yet.");
+    } catch { say("Couldn't load your enquiries."); }
+  });
+}
+</script></body></html>
