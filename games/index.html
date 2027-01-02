@@ -9,24 +9,24 @@
 <meta property="og:title" content="deepwell.games — Choose Your Game">
 <meta property="og:description" content="APOGEE: the rarer your answer, the higher you fly. NEXUS RELAY: who's the mystery guest? HYPE RIOT: 90 seconds, 3 mini-rounds, one electrified crowd. LUMEN VAULT: solve the locks, pour the light. All free, all in your browser.">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/games/arena.css">
 </head>
 <body>
 
+<div class="wrap"><nav><b>Moonforge Games</b><a href="/">deepwell</a><a href="/web/">Websites</a><a href="/web/pricing/">Pricing</a><a href="/games/" aria-current=page>Games</a><a href="/account/">Sign in</a></nav></div>
 <header class="site-head">
-  <p><a href="/" style="color:#fff">← deepwell home</a></p>
-  <p>MOONFORGE GAMES</p>
-  <p class="domain">deepwell<span class="domain-tld">.games</span></p>
-  <h1>CHOOSE YOUR GAME</h1>
+      <h1>Choose your game</h1>
   <p class="tagline">Five games live on this domain — a flight to the stars, a signal to decode, a 90-second riot, a vault full of light, and an open-world street racer.</p>
 </header>
 
-<main class="picker">
+<main class="picker" aria-label="Games">
 
   <!-- APOGEE (Deepwell) — the rare-answer trivia SPACE flight. Lives
        in its OWN repository and is served from this repo's Pages at
        its own path; this hub only links to it. The link target is
        configured in the GAME_URLS script at the bottom. -->
-  <article class="card card-deepwell">
+  <article class="card card-deepwell" data-shape="rocket" data-color="#9d7bff" data-name="APOGEE" style="--game:#9d7bff">
     <div class="stars" aria-hidden="true">
       <span class="star s1"></span><span class="star s2"></span>
       <span class="star s3"></span><span class="star s4"></span>
@@ -48,7 +48,7 @@
   <!-- NEXUS RELAY — signal triangulation. Lives in its OWN repository
        (this one) and is served from its own GitHub Pages URL; this hub
        only links to it. Target configured in GAME_URLS below. -->
-  <article class="card card-nexus">
+  <article class="card card-nexus" data-shape="rings" data-color="#ffb021" data-name="Nexus Relay" style="--game:#ffb021">
     <div class="signal-rings" aria-hidden="true"></div>
     <p class="card-kicker">📡 WHO'S THE MYSTERY GUEST?</p>
     <h2 class="card-title nexus-title">NEXUS&nbsp;RELAY</h2>
@@ -68,7 +68,7 @@
        repository (Hype-Riot) and is served from its own GitHub Pages
        URL; this hub only links to it. Target configured in
        GAME_URLS below. -->
-  <article class="card card-hype">
+  <article class="card card-hype" data-shape="burst" data-color="#ff2e99" data-name="Hype Riot" style="--game:#ff2e99">
     <div class="stage-beams" aria-hidden="true"></div>
     <p class="card-kicker">⚡ THE 90-SECOND GAME SHOW</p>
     <h2 class="card-title hype-title">HYPE&nbsp;RIOT</h2>
@@ -89,7 +89,7 @@
        Pages URL (note: the served path is /Lumen-vault/); this hub
        only links to it. Target configured in GAME_URLS below. Its
        identity is Kinetic Obsidian & Liquid Brass. -->
-  <article class="card card-lumen">
+  <article class="card card-lumen" data-shape="crystal" data-color="#ffd27a" data-name="Lumen Vault" style="--game:#ffd27a">
     <p class="card-kicker">🔆 THE TACTILE PUZZLE VAULT</p>
     <h2 class="card-title lumen-title">LUMEN&nbsp;VAULT</h2>
     <p class="card-blurb">
@@ -108,7 +108,7 @@
   <!-- PROJECT APEX — open-world 3D street racing. Lives in its OWN
        repository (game) and is served from its own GitHub Pages URL;
        this hub only links to it. Target configured in GAME_URLS. -->
-  <article class="card card-apex">
+  <article class="card card-apex" data-shape="road" data-color="#21d4ff" data-name="Project Apex" style="--game:#21d4ff">
     <p class="card-kicker">🏎️ OPEN-WORLD STREET RACING</p>
     <h2 class="card-title apex-title">PROJECT&nbsp;APEX</h2>
     <p class="card-blurb">
@@ -124,6 +124,13 @@
   </article>
 
 </main>
+<div class="hud" hidden>
+  <button class="pad" id="prev" aria-label="Previous game">&#9664;</button>
+  <div class="slots" role="group" aria-label="Pick a game"></div>
+  <button class="pad" id="next" aria-label="Next game">&#9654;</button>
+  <div class="extras"><button class="pad wide" id="lucky">Surprise me</button><button class="pad wide" id="sound" aria-pressed="false">Sound off</button></div>
+  <p class="keys">Swipe or drag to switch. On a keyboard use the arrow keys and Enter. Gamepads work too.</p>
+</div>
 
 <script>
   /* ================================================================
@@ -159,5 +166,7 @@
   <p>All five games are free, run entirely in your browser, and need no downloads or sign-up.</p>
 </footer>
 
+<script src="/fx.js"></script>
+<script src="/games/arcade.js"></script>
 </body>
 </html>

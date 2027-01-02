@@ -1,0 +1,49 @@
+/* one game per screen, alternating sides, with the particle model beside it */
+body{background:transparent;display:block;padding:0;min-height:0}
+body::before,body::after{display:none}
+.site-head{max-width:1160px;margin:auto;padding:0 22px;text-align:left;width:100%}
+.site-head h1{font-family:Unbounded,system-ui,sans-serif;font-size:clamp(38px,7vw,88px);background:none;color:var(--ice);-webkit-text-fill-color:currentColor;text-shadow:0 2px 30px var(--void);letter-spacing:-.04em}
+.tagline{color:var(--mute);max-width:30em;margin:0}
+.picker{display:block;max-width:1160px;margin:auto;padding:0 22px}
+.picker .card{width:min(100%,500px);min-height:0;margin:0 0 45vh;padding:38px 32px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);--cut:46px;transition:transform .15s}
+.picker .card:nth-child(odd){margin-left:auto}
+.picker .card:hover{transform:none}
+.site-foot{text-align:center;padding:20px 22px 50px;color:var(--mute)}
+@media (max-aspect-ratio:9/10){.picker .card{margin:0 0 46vh}.picker .card:first-child{margin-top:20vh}}
+.picker .card:nth-child(even){--facet:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)))}
+.picker .cta{border-radius:0;clip-path:var(--blade);font-family:Unbounded,system-ui,sans-serif;padding:17px 26px;text-align:center}
+
+/* ---------- game select ---------- */
+.arcade{--game:#9d7bff;overflow-x:hidden}
+.arcade::before{content:"";display:block;position:fixed;left:-50%;right:-50%;bottom:0;height:46vh;z-index:-1;pointer-events:none;opacity:.4;
+  background:repeating-linear-gradient(90deg,transparent 0 58px,var(--game) 58px 60px),repeating-linear-gradient(0deg,transparent 0 58px,var(--game) 58px 60px);
+  transform:perspective(320px) rotateX(62deg);transform-origin:bottom;-webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000);animation:floor 1.2s linear infinite}
+@keyframes floor{to{background-position:0 60px}}
+.arcade .site-head{text-align:center;padding-top:clamp(150px,30vh,300px)}
+.arcade .site-head h1{font-size:clamp(26px,5vw,52px);margin:0}
+.arcade .tagline{display:none}
+.arcade .picker{position:relative;perspective:1200px;touch-action:pan-y;margin-top:18px;user-select:none;-webkit-user-select:none;cursor:grab}
+.arcade .picker .card{position:absolute;top:0;left:50%;width:min(82vw,460px);margin:0;padding:28px 26px;transition:none;transform-style:flat;
+  background:conic-gradient(from var(--spin),var(--game),transparent 30%,var(--game) 50%,transparent 80%,var(--game))}
+.arcade .picker .card:not(.front){cursor:pointer}
+.arcade .picker .card:not(.front) .cta{pointer-events:none}
+.hud{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;max-width:900px;margin:22px auto 0;padding:0 16px}
+.pad,.slot{border:0;cursor:pointer;color:var(--ice);font:700 14px Manrope,system-ui,sans-serif;background:#1c0d3ae6;clip-path:var(--blade);padding:13px 20px;transition:background .2s,transform .1s}
+.pad:active,.slot:active{transform:scale(.92)}
+.slots{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;order:-1;width:100%}
+.slot[aria-pressed=true]{background:var(--game);color:#0b0318}
+.extras{display:flex;gap:10px}.keys{width:100%;text-align:center;font-size:13px;margin:6px auto 0}
+.pad:focus-visible,.slot:focus-visible{outline-offset:-5px;outline-color:#fff}
+body.launch main,body.launch header,body.launch .hud{transition:transform .65s cubic-bezier(.6,0,1,.6),opacity .65s;transform:scale(1.5);opacity:0}
+@media (prefers-reduced-motion:reduce){.arcade::before{animation:none}}
+html:has(.arcade){overflow-x:hidden}
+.arcade .picker{overflow-x:clip}
+@media (max-width:600px){
+  .arcade .site-head{padding-top:21vh}.arcade .site-head h1{font-size:22px}
+  .arcade .picker{margin-top:8px}
+  .arcade .picker .card{padding:20px 22px;gap:8px}
+  .arcade .card-kicker{font-size:11px;letter-spacing:.08em}
+  .arcade .card-blurb{font-size:14px;line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;flex-grow:0}
+  .arcade .card-facts{display:none}
+}
+@media (min-width:601px){.arcade .site-head{padding-top:clamp(110px,24vh,260px)}.arcade .site-head h1{font-size:clamp(28px,3.4vw,44px)}.arcade .picker{margin-top:6px}.arcade .picker .card{padding:22px 30px;gap:8px}}

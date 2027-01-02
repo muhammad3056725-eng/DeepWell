@@ -2,24 +2,29 @@
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>deepwell — websites and games</title>
 <meta name="description" content="deepwell is home to Moonforge Web, websites for small businesses, and Moonforge Games, free browser games.">
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#07131f;color:#eef6fb;font:16px/1.6 system-ui,sans-serif;display:grid;place-items:center;padding:32px 20px}
-main{width:100%;max-width:880px;text-align:center}h1{font-size:clamp(44px,10vw,84px);margin:0;line-height:1}p{color:#9fb6c8}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:40px;text-align:left}
-a{display:block;text-decoration:none;color:inherit;background:#0f2233;border:1px solid #1d3a52;border-radius:16px;padding:32px}
-a:hover,a:focus-visible{border-color:#5ee0d0}h2{margin:0}b{color:#5ee0d0}footer{margin-top:40px;color:#9fb6c8;font-size:14px}
-
-html{background:#030a12}body{background:transparent;place-items:center start;padding-left:max(20px,7vw)}
-main{max-width:620px;text-align:left}
-h1{font-size:clamp(56px,10vw,112px);letter-spacing:-.04em;background:linear-gradient(100deg,#fff 35%,#5ee0d0 70%,#ffb35c);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
-.two{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-a{background:radial-gradient(240px at var(--mx,50%) var(--my,0%),#5ee0d033,transparent 70%),#0b1c2bb8;backdrop-filter:blur(10px);padding:24px;transition:transform .15s,border-color .2s}
-@media (max-aspect-ratio:1/1){body{place-items:end center;padding:38vh 20px 24px}}
-</style></head><body><main>
-<p><a href="account/" style="display:inline;padding:8px 16px;border-radius:99px">Sign in</a></p><h1>deepwell</h1><p>One studio, two crafts.</p>
-<div class="two">
-<a data-tilt href="web/"><h2>Moonforge Web</h2><p>Websites for cafés and small businesses: menu, map and contact buttons.</p><b>See designs and pricing →</b></a>
-<a data-tilt href="games/"><h2>Moonforge Games</h2><p>Free games that run in your browser, with no downloads or sign-up.</p><b>Play now →</b></a>
-</div>
-<footer>deepwell.games</footer>
-</main><script src="fx.js"></script></body></html>
+<meta name="theme-color" content="#05010d">
+<link rel="stylesheet" href="/site.css">
+<style>.word{font-size:clamp(46px,12.5vw,168px);letter-spacing:-.05em;margin-bottom:.15em}.lead{font-size:20px}</style></head><body><div class="wrap"><nav><b>deepwell</b><a href="/" aria-current=page>deepwell</a><a href="/web/">Websites</a><a href="/web/pricing/">Pricing</a><a href="/games/">Games</a><a href="/account/">Sign in</a></nav></div>
+<main class="wrap">
+<section class="stage" data-shape="well">
+<h1 class="word rise">deepwell</h1>
+<p class="lead rise">A small studio that builds websites and games. Scroll to dive in.</p>
+<p class="note rise">Drag to turn the well. Press and hold to pull it in, then let go.</p>
+</section>
+<section class="stage" data-shape="screen" data-side="right">
+<h2>Websites that bring people to your door</h2>
+<p>Menu, photos, map and a WhatsApp button for cafés and small businesses, made by Moonforge Web.</p>
+<div class="row"><a class="btn" href="web/">See Moonforge Web</a><a class="btn ghost" href="web/pricing/">Prices</a></div>
+</section>
+<section class="stage" data-shape="knot" data-side="left" style="align-items:flex-end">
+<div><h2>Games you can play right now</h2>
+<p>Free games from Moonforge Games that run in your browser, with no downloads or sign-up.</p>
+<a class="btn" href="games/">Play the games</a></div>
+</section>
+<section class="stage short" data-shape="sphere" data-side="center" style="align-items:center;text-align:center">
+<h2>Have something in mind?</h2><p>Tell us about it and we will reply.</p>
+<div class="row"><a class="btn" href="web/#order">Start a website</a><a class="btn ghost" href="https://instagram.com/moonforge.web" target="_blank" rel="noopener">@moonforge.web</a></div>
+<footer><a href="mailto:muhammad3056725@gmail.com">muhammad3056725@gmail.com</a></footer>
+</section>
+</main>
+<script src="/fx.js"></script></body></html>

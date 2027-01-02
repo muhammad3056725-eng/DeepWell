@@ -2,60 +2,44 @@
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Moonforge Web — websites for cafés and small businesses</title>
 <meta name="description" content="Simple, fast websites for cafés and small businesses: menu, photos, map and a WhatsApp button.">
-<style>
-:root{--bg:#07131f;--panel:#0f2233;--ink:#eef6fb;--mute:#9fb6c8;--acc:#5ee0d0}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
-.wrap{max-width:1040px;margin:auto;padding:0 20px}
-nav{display:flex;flex-wrap:wrap;gap:18px;padding:18px 0;align-items:center}nav b{margin-right:auto;font-size:20px}a{color:var(--acc)}nav a{text-decoration:none}
-header{padding:60px 0 30px}h1{font-size:clamp(32px,6vw,58px);line-height:1.1;margin:0 0 16px}header p{color:var(--mute);max-width:560px;font-size:19px}
-h2{margin:64px 0 8px;font-size:30px}h3{margin:28px 0 10px;color:var(--mute);font-size:15px}
-.btn{display:inline-block;background:var(--acc);color:#04211e;border:0;border-radius:8px;padding:12px 20px;font:600 16px system-ui,sans-serif;text-decoration:none;cursor:pointer}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
-.card,.box{background:var(--panel);border:1px solid #1d3a52;border-radius:12px;padding:18px}
-.card{text-decoration:none;color:var(--ink)}.card:hover,.card:focus-visible{border-color:var(--acc)}.card span{display:block;color:var(--mute);font-size:14px}
-.price{font-size:30px;font-weight:700;margin:4px 0}.note{color:var(--mute);font-size:14px}
-form{display:grid;gap:12px;max-width:520px}label{display:grid;gap:4px}input,textarea{background:var(--panel);color:var(--ink);border:1px solid #2b5070;border-radius:8px;padding:10px;font:inherit}
-.row{display:flex;gap:10px;flex-wrap:wrap}footer{margin:60px 0 30px;color:var(--mute);font-size:14px}
-
-/* 3D glass */
-html{background:#030a12}body{background:transparent}
-.card,.box{background:radial-gradient(240px at var(--mx,50%) var(--my,0%),#5ee0d02e,transparent 70%),#0b1c2bcc;backdrop-filter:blur(8px);transition:transform .15s,border-color .2s;transform-style:preserve-3d}
-header{min-height:78vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0}
-h1{background:linear-gradient(100deg,#fff 30%,#5ee0d0 65%,#ffb35c);-webkit-background-clip:text;background-clip:text;color:transparent;max-width:640px;padding-bottom:.1em}
-.btn{box-shadow:0 0 28px #5ee0d066}
-@media (max-aspect-ratio:1/1){header{justify-content:flex-end;padding-bottom:30px}}
-.reveal{opacity:0;translate:0 24px;transition:opacity .6s,translate .6s,transform .15s}.reveal.seen{opacity:1;translate:0}[hidden]{display:none!important}
-</style></head><body><div class="wrap">
-<nav><b>Moonforge Web</b><a href="/">deepwell home</a><a href="#work">Designs</a><a href="#pricing">Pricing</a><a href="#order">Order</a><a href="/games/">Games</a><a href="../account/">Sign in</a></nav>
-<header><h1>A website your café can be proud of</h1>
-<p>Your menu, photos, opening hours, map and a WhatsApp button, on one fast page that works on any phone.</p>
-<a class="btn" href="#order">Ask for your website</a></header>
-
-<h2 id="pricing">Pricing</h2>
-<div class="grid">
-<div class="box"><strong>Pakistan</strong><div class="price">PKR 15,000</div>once, then PKR 2,000 a month for menu and hours updates</div>
-<div class="box"><strong>International</strong><div class="price">US$99</div>once, then US$10 a month for menu and hours updates</div>
-<div class="box"><strong>Included</strong><br>One-page site, your menu and photos, map, contact buttons and one round of changes. Your own domain costs extra and is registered in your name.</div>
-</div>
-<p class="note">How it works: send your details, approve the design, pay 50% in advance, and pay the rest at handover.</p>
-
-<h2 id="work">Design samples</h2>
+<meta name="theme-color" content="#05010d">
+<link rel="stylesheet" href="/site.css">
+<style>.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 28px}
+.card{display:block;text-decoration:none;padding:16px 0;border-bottom:1px solid var(--line);transition:padding .25s,border-color .25s}
+.card strong{display:block;font-size:17px}.card span{font-size:14px;color:var(--mute)}
+.card:hover,.card:focus-visible{padding-left:12px;border-color:var(--pink)}
+.panel{background:#07021299;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:28px;padding:32px clamp(18px,4vw,40px)}
+#work-wrap{min-height:100svh;padding-top:60px}.order{max-width:520px;width:100%}</style></head><body><div class="wrap"><nav><b>Moonforge Web</b><a href="/">deepwell</a><a href="/web/" aria-current=page>Websites</a><a href="/web/pricing/">Pricing</a><a href="/games/">Games</a><a href="/account/">Sign in</a></nav></div>
+<main class="wrap">
+<header class="stage" data-shape="screen">
+<h1 class="rise">A website your café can be proud of</h1>
+<p class="rise">Your menu, photos, opening hours, map and a WhatsApp button, on one fast page that works on any phone.</p>
+<div class="row rise"><a class="btn" href="#order">Ask for your website</a><a class="btn ghost" href="#work">See designs</a></div>
+</header>
+<section class="stage short" data-shape="rings" data-side="right">
+<h2 id="pricing">From PKR 15,000 or US$99</h2>
+<p>Plus a monthly fee for updates. Every package and add-on has its price listed.</p>
+<a class="btn" href="pricing/">See all prices</a>
+</section>
+<section id="work-wrap" data-shape="wave" data-side="center" data-gain=".55">
+<div class="panel"><h2 id="work">Design samples</h2>
 <p class="note">These are unsolicited concept designs. The businesses named did not commission them and are not affiliated with deepwell. Owners can ask for theirs to be removed.</p>
-<input id="search" type="search" placeholder="Search designs by name or city" aria-label="Search designs" style="width:100%;max-width:420px">
-<h3>Pakistan &amp; Middle East</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/heaven-slice-demo/" target="_blank" rel="noopener"><strong>Heaven Slice Cafe &amp; Restaurant</strong><span>Islamabad</span></a><a class="card" href="https://muhammad3056725-eng.github.io/cafe-delices-demo/" target="_blank" rel="noopener"><strong>Café Délices</strong><span>Dubai</span></a></div><h3>UK &amp; Europe</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/a-small-place-demo/" target="_blank" rel="noopener"><strong>a Small Place</strong><span>London</span></a><a class="card" href="https://muhammad3056725-eng.github.io/merro-demo/" target="_blank" rel="noopener"><strong>MERRO</strong><span>London</span></a><a class="card" href="https://muhammad3056725-eng.github.io/lodestar-coffee-demo/" target="_blank" rel="noopener"><strong>Lodestar Coffee</strong><span>London</span></a><a class="card" href="https://muhammad3056725-eng.github.io/garden-cafe-brighton-demo/" target="_blank" rel="noopener"><strong>Garden Cafe</strong><span>Brighton</span></a><a class="card" href="https://muhammad3056725-eng.github.io/pantopia-demo/" target="_blank" rel="noopener"><strong>Pantopia</strong><span>Amsterdam</span></a><a class="card" href="https://muhammad3056725-eng.github.io/owen-milano-demo/" target="_blank" rel="noopener"><strong>OWEN</strong><span>Milan</span></a><a class="card" href="https://muhammad3056725-eng.github.io/bonanza-berlin-demo/" target="_blank" rel="noopener"><strong>Bonanza Coffee</strong><span>Berlin</span></a></div><h3>Asia</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/bu-pin-demo/" target="_blank" rel="noopener"><strong>Bu Pin 补品</strong><span>Singapore</span></a><a class="card" href="https://muhammad3056725-eng.github.io/cmp-coffee-demo/" target="_blank" rel="noopener"><strong>CMP Coffee</strong><span>Seoul</span></a><a class="card" href="https://muhammad3056725-eng.github.io/a-keen-house-demo/" target="_blank" rel="noopener"><strong>A Keen House</strong><span>Bangkok</span></a><a class="card" href="https://muhammad3056725-eng.github.io/fuglen-tokyo-demo/" target="_blank" rel="noopener"><strong>Fuglen</strong><span>Tokyo</span></a></div><h3>Americas, Africa &amp; Oceania</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/juliets-cafe-demo/" target="_blank" rel="noopener"><strong>Juliet&#x27;s Cafe</strong><span>Vancouver</span></a><a class="card" href="https://muhammad3056725-eng.github.io/cafe-chiffon-demo/" target="_blank" rel="noopener"><strong>Cafe Chiffon</strong><span>Cape Town</span></a><a class="card" href="https://muhammad3056725-eng.github.io/pilar-ponsonby-demo/" target="_blank" rel="noopener"><strong>Pilar Cafe &amp; Eatery</strong><span>Auckland</span></a><a class="card" href="https://muhammad3056725-eng.github.io/sml-cafe-demo/" target="_blank" rel="noopener"><strong>SML Cafe</strong><span>North Willoughby</span></a></div><h3>More designs</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/daily-dose-demo/" target="_blank" rel="noopener"><strong>Daily Dose Coffee Bar</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/weirdough-bakery-demo/" target="_blank" rel="noopener"><strong>Weirdough Bakery</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/fika-stamford-demo/" target="_blank" rel="noopener"><strong>Fika Stamford</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/wildhearts-cafe-demo/" target="_blank" rel="noopener"><strong>Wildhearts Cafe</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/heart-bakes-demo/" target="_blank" rel="noopener"><strong>Heart Bakes</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/lilla-bakehouse-demo/" target="_blank" rel="noopener"><strong>Lilla Bakehouse</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/brewtown-newtown-demo/" target="_blank" rel="noopener"><strong>Brewtown Newtown</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/kuna-cafe-demo/" target="_blank" rel="noopener"><strong>Kuna Cafe &amp; Bakery</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/matcha-kobo-demo/" target="_blank" rel="noopener"><strong>Matcha Kobo</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/athenaeum-library-demo/" target="_blank" rel="noopener"><strong>The Athenaeum Public Library</strong><span>View design</span></a></div>
-
-<h2 id="order">Ask for your website</h2>
+<input id="search" type="search" placeholder="Search designs by name or city" aria-label="Search designs" style="max-width:420px">
+<h3>Pakistan &amp; Middle East</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/heaven-slice-demo/" target="_blank" rel="noopener"><strong>Heaven Slice Cafe &amp; Restaurant</strong><span>Islamabad</span></a><a class="card" href="https://muhammad3056725-eng.github.io/cafe-delices-demo/" target="_blank" rel="noopener"><strong>Café Délices</strong><span>Dubai</span></a></div><h3>UK &amp; Europe</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/a-small-place-demo/" target="_blank" rel="noopener"><strong>a Small Place</strong><span>London</span></a><a class="card" href="https://muhammad3056725-eng.github.io/merro-demo/" target="_blank" rel="noopener"><strong>MERRO</strong><span>London</span></a><a class="card" href="https://muhammad3056725-eng.github.io/lodestar-coffee-demo/" target="_blank" rel="noopener"><strong>Lodestar Coffee</strong><span>London</span></a><a class="card" href="https://muhammad3056725-eng.github.io/garden-cafe-brighton-demo/" target="_blank" rel="noopener"><strong>Garden Cafe</strong><span>Brighton</span></a><a class="card" href="https://muhammad3056725-eng.github.io/pantopia-demo/" target="_blank" rel="noopener"><strong>Pantopia</strong><span>Amsterdam</span></a><a class="card" href="https://muhammad3056725-eng.github.io/owen-milano-demo/" target="_blank" rel="noopener"><strong>OWEN</strong><span>Milan</span></a><a class="card" href="https://muhammad3056725-eng.github.io/bonanza-berlin-demo/" target="_blank" rel="noopener"><strong>Bonanza Coffee</strong><span>Berlin</span></a></div><h3>Asia</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/bu-pin-demo/" target="_blank" rel="noopener"><strong>Bu Pin 补品</strong><span>Singapore</span></a><a class="card" href="https://muhammad3056725-eng.github.io/cmp-coffee-demo/" target="_blank" rel="noopener"><strong>CMP Coffee</strong><span>Seoul</span></a><a class="card" href="https://muhammad3056725-eng.github.io/a-keen-house-demo/" target="_blank" rel="noopener"><strong>A Keen House</strong><span>Bangkok</span></a><a class="card" href="https://muhammad3056725-eng.github.io/fuglen-tokyo-demo/" target="_blank" rel="noopener"><strong>Fuglen</strong><span>Tokyo</span></a></div><h3>Americas, Africa &amp; Oceania</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/juliets-cafe-demo/" target="_blank" rel="noopener"><strong>Juliet&#x27;s Cafe</strong><span>Vancouver</span></a><a class="card" href="https://muhammad3056725-eng.github.io/cafe-chiffon-demo/" target="_blank" rel="noopener"><strong>Cafe Chiffon</strong><span>Cape Town</span></a><a class="card" href="https://muhammad3056725-eng.github.io/pilar-ponsonby-demo/" target="_blank" rel="noopener"><strong>Pilar Cafe &amp; Eatery</strong><span>Auckland</span></a><a class="card" href="https://muhammad3056725-eng.github.io/sml-cafe-demo/" target="_blank" rel="noopener"><strong>SML Cafe</strong><span>North Willoughby</span></a></div><h3>More designs</h3><div class="grid"><a class="card" href="https://muhammad3056725-eng.github.io/daily-dose-demo/" target="_blank" rel="noopener"><strong>Daily Dose Coffee Bar</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/weirdough-bakery-demo/" target="_blank" rel="noopener"><strong>Weirdough Bakery</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/fika-stamford-demo/" target="_blank" rel="noopener"><strong>Fika Stamford</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/wildhearts-cafe-demo/" target="_blank" rel="noopener"><strong>Wildhearts Cafe</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/heart-bakes-demo/" target="_blank" rel="noopener"><strong>Heart Bakes</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/lilla-bakehouse-demo/" target="_blank" rel="noopener"><strong>Lilla Bakehouse</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/brewtown-newtown-demo/" target="_blank" rel="noopener"><strong>Brewtown Newtown</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/kuna-cafe-demo/" target="_blank" rel="noopener"><strong>Kuna Cafe &amp; Bakery</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/matcha-kobo-demo/" target="_blank" rel="noopener"><strong>Matcha Kobo</strong><span>View design</span></a><a class="card" href="https://muhammad3056725-eng.github.io/athenaeum-library-demo/" target="_blank" rel="noopener"><strong>The Athenaeum Public Library</strong><span>View design</span></a></div></div>
+</section>
+<section class="stage" data-shape="sphere" data-side="right">
+<div class="order glass"><h2 id="order">Ask for your website</h2>
 <form id="f">
 <label>Business name<input name="biz" required></label>
 <label>City<input name="city" required></label>
 <label>Your name<input name="who" required></label>
 <label>What do you need?<textarea name="need" rows="4"></textarea></label>
-<div class="row"><button class="btn" name="via" value="ig">Message on Instagram</button><button class="btn" name="via" value="mail">Send by email</button></div>
+<div class="row"><button class="btn" name="via" value="ig">Message on Instagram</button><button class="btn ghost" name="via" value="mail">Send by email</button></div>
 <p class="note" id="msg" role="status"></p>
-</form>
-
-<footer><a href="mailto:muhammad3056725@gmail.com">muhammad3056725@gmail.com</a> · <a href="https://instagram.com/moonforge.web" target="_blank" rel="noopener">@moonforge.web</a><br>Moonforge Web, part of deepwell</footer>
-</div>
+</form></div>
+</section>
+<footer><a href="mailto:muhammad3056725@gmail.com">muhammad3056725@gmail.com</a> and <a href="https://instagram.com/moonforge.web" target="_blank" rel="noopener">@moonforge.web</a><br>Moonforge Web, part of deepwell</footer>
+</main>
 <script>
 const EMAIL = "muhammad3056725@gmail.com", INSTAGRAM = "moonforge.web";
 const f = document.getElementById("f"), msg = document.getElementById("msg");
@@ -73,11 +57,8 @@ f.addEventListener("submit", ev => {
   navigator.clipboard ? navigator.clipboard.writeText(text).then(() => done(true), () => done(false)) : done(false);
   window.open(`https://ig.me/m/${INSTAGRAM}`, "_blank", "noopener");
 });
-</script><script src="../fx.js"></script>
+</script><script src="/fx.js"></script>
 <script>
-// cards rise into view, and the search box filters them
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("seen"); io.unobserve(e.target); } }));
-document.querySelectorAll(".card,.box").forEach(el => { el.classList.add("reveal"); io.observe(el); });
 document.getElementById("search").addEventListener("input", e => {
   const q = e.target.value.trim().toLowerCase();
   document.querySelectorAll("a.card").forEach(c => c.hidden = !c.textContent.toLowerCase().includes(q));
