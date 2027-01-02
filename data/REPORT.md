@@ -1,7 +1,7 @@
 # DEEPWELL data report
 
-Built: 2027-01-02 · Manifest version: 132
-Packs: 358 · Answers: 382,561 · Pack bytes: 27,381,644 (26.11 MiB) / 60 MiB
+Built: 2027-01-02 · Manifest version: 134
+Packs: 358 · Answers: 382,572 · Pack bytes: 27,383,853 (26.12 MiB) / 60 MiB
 
 ## Category coverage
 
@@ -13,16 +13,16 @@ Packs: 358 · Answers: 382,561 · Pack bytes: 27,381,644 (26.11 MiB) / 60 MiB
 | Film & TV | 13 | 28816 | 980 |
 | Food | 14 | 6766 | 162.5 |
 | Games | 6 | 7897 | 816 |
-| Geography | 47 | 85198 | 1001 |
+| Geography | 47 | 85205 | 1001 |
 | History | 18 | 26778 | 958 |
 | Language | 10 | 5673 | 252 |
 | Literature | 12 | 26302 | 973 |
 | Music | 15 | 42305 | 2570 |
 | Mythology | 5 | 2945 | 597 |
-| Nature | 10 | 18969 | 665.5 |
+| Nature | 10 | 18968 | 665.5 |
 | People | 22 | 36569 | 1035 |
-| Science | 10 | 7816 | 190.5 |
-| Space | 14 | 8789 | 306.5 |
+| Science | 10 | 7820 | 190.5 |
+| Space | 14 | 8790 | 306.5 |
 | Sports | 11 | 27328 | 1772 |
 | Technology | 10 | 5732 | 700 |
 | Transport | 4 | 4266 | 1083 |
@@ -71,21 +71,16 @@ None recorded.
 
 | Prompt | Added | Removed |
 |---|---:|---:|
-| country | 1 | 0 |
-| capital | 1 | 0 |
-| city | 12 | 15 |
-| volcano | 22 | 0 |
-| waterfall | 2 | 0 |
-| national-park | 1 | 0 |
-| glacier | 0 | 1 |
-| canyon | 2 | 0 |
-| world-heritage | 3 | 0 |
-| airport | 4 | 7 |
-| stadium | 1 | 8 |
-| skyscraper | 2 | 0 |
-| cathedral | 7 | 1 |
-| lighthouse | 1 | 0 |
+| historical-country | 7 | 0 |
+| asteroid | 7 | 7 |
+| exoplanet | 1 | 0 |
+| mineral | 8 | 8 |
+| discipline | 4 | 0 |
+| mammal | 1 | 3 |
+| bird | 109 | 33 |
+| amphibian | 1 | 6 |
+| shark | 0 | 2 |
 
 ## Repository size check
 
-Raw answer data size (data/linked + data/packs): 27,381,644 bytes (26.11 MiB); budget 60 MiB.
+Raw answer data size (data/linked + data/packs): 27,383,853 bytes (26.12 MiB); budget 60 MiB.
